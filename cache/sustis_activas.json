@@ -1,25 +1,10 @@
 {
   "_meta": {
-    "last_fetched_at": "2026-11-30T15:30:29.819590+00:00",
+    "last_fetched_at": "2026-11-30T22:45:50.204448+00:00",
     "schema_version": 1,
-    "count": 63
+    "count": 62
   },
   "items": [
-    {
-      "key": "LEAS-8788",
-      "subtask_status": "Solicitado",
-      "cliente": "SinVello Jerez",
-      "loc": "Avenida de Arcos, C. Mosa, 52, 11405 Jerez de la Frontera, Cádiz",
-      "consola_susti": null,
-      "manipulo_susti": null,
-      "fecha_envio": null,
-      "parent_key": "LEAS-8783",
-      "parent_status": "Pendiente recogida",
-      "parent_cliente": "SinVello Jerez",
-      "consola_averiada": "90860",
-      "manipulo_averiado": "30361",
-      "modelo": ""
-    },
     {
       "key": "LEAS-8740",
       "subtask_status": "Solicitado",
@@ -126,21 +111,6 @@
       "modelo": ""
     },
     {
-      "key": "LEAS-8338",
-      "subtask_status": "Solicitado",
-      "cliente": "Laser Factory Granollers",
-      "loc": "C/ Santa Apolonia, 3-7, Bajos, 08401",
-      "consola_susti": null,
-      "manipulo_susti": null,
-      "fecha_envio": null,
-      "parent_key": "LEAS-8311",
-      "parent_status": "Resuelto",
-      "parent_cliente": "Laser Factory Granollers",
-      "consola_averiada": "C00395",
-      "manipulo_averiado": "H00395",
-      "modelo": ""
-    },
-    {
       "key": "LEAS-8219",
       "subtask_status": "Solicitado",
       "cliente": "Sinvello Arrecife Lanzarote",
@@ -198,6 +168,21 @@
       "parent_cliente": "Sin Vello Pozuelo",
       "consola_averiada": "",
       "manipulo_averiado": "H00262",
+      "modelo": ""
+    },
+    {
+      "key": "LEAS-8788",
+      "subtask_status": "Equipo enviado",
+      "cliente": "SinVello Jerez",
+      "loc": "Avenida de Arcos, C. Mosa, 52, 11405 Jerez de la Frontera, Cádiz",
+      "consola_susti": "91119",
+      "manipulo_susti": null,
+      "fecha_envio": "2026-11-30T17:00:00.000+0100",
+      "parent_key": "LEAS-8783",
+      "parent_status": "Pendiente recogida",
+      "parent_cliente": "SinVello Jerez",
+      "consola_averiada": "90860",
+      "manipulo_averiado": "30361",
       "modelo": ""
     },
     {
@@ -464,7 +449,7 @@
       "manipulo_susti": "SUSTQUAD035",
       "fecha_envio": "2026-11-11T17:00:00.000+0100",
       "parent_key": "LEAS-8305",
-      "parent_status": "Inspección de salida",
+      "parent_status": "Devuelto a cliente",
       "parent_cliente": "Malie Urbil",
       "consola_averiada": "",
       "manipulo_averiado": "40288",
@@ -479,7 +464,7 @@
       "manipulo_susti": null,
       "fecha_envio": "2026-11-11T10:10:00.000+0100",
       "parent_key": "LEAS-8449",
-      "parent_status": "Inspección de salida",
+      "parent_status": "Devuelto a cliente",
       "parent_cliente": "Beleco Fan Mallorca",
       "consola_averiada": "91130",
       "manipulo_averiado": "",
@@ -562,14 +547,14 @@
     },
     {
       "key": "LEAS-8289",
-      "subtask_status": "En préstamo",
+      "subtask_status": "Gestionada recogida",
       "cliente": "SinVello Cartagena",
       "loc": "C. Jiménez de la Espada, 67, 30203 Cartagena, Murcia",
       "consola_susti": null,
       "manipulo_susti": "H01033",
       "fecha_envio": "2026-11-04T16:31:00.000+0100",
       "parent_key": "LEAS-8285",
-      "parent_status": "Devuelto a cliente",
+      "parent_status": "Resuelto",
       "parent_cliente": "SinVello Cartagena",
       "consola_averiada": "C00403",
       "manipulo_averiado": "H00403",
