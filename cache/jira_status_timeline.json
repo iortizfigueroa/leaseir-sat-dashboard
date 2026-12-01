@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "last_fetched_at": "2026-12-01T08:40:04.553747+00:00",
+    "last_fetched_at": "2026-12-01T22:40:52.364800+00:00",
     "schema_version": 2
   },
   "tickets": {
@@ -35447,8 +35447,8 @@
       "factura_pendiente": null,
       "factura_estado": "",
       "factura_fecha_venc": null,
-      "presupuesto_status_raw": 0,
-      "presupuesto_estado": "Pendiente"
+      "presupuesto_status_raw": -1,
+      "presupuesto_estado": "Cancelado"
     },
     "LEAS-5553": {
       "key": "LEAS-5553",
@@ -68618,7 +68618,7 @@
       "gestion": "Interna",
       "mantenimiento": "No",
       "presupuesto": "",
-      "ult_comentario": "2026-11-23 Jonathan Zarauza — Se han realizado mediciones y pruebas de temperatura (registradas en la hoja de cálculo \"Elha punteras\"). No se ha detectado ningún problema de calentamiento en la puntera. El pegamento del zafiro de la puntera se aprecia desgastado aunque no se observan rastros de humedad en el interior. Diodo calibrado un poco alto en AUTO. Presupuestar: Cambio de puntera (opcional) Calibrado y medición de energías.",
+      "ult_comentario": "2026-12-01 Alejandro Vicente — Cristina (vía panel, 15:05): se lo paso a Borja",
       "transitions": [
         [
           "2026-09-28T09:36:55.690+0200",
@@ -68666,7 +68666,7 @@
           "Presupuesto preparado pendiente de enviar"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:13.978825+00:00"
+      "fetched_at": "2026-12-01T22:40:22.346227+00:00"
     },
     "LEAS-4907": {
       "key": "LEAS-4907",
@@ -193765,7 +193765,7 @@
           "En reparación"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:14.524278+00:00"
+      "fetched_at": "2026-12-01T22:40:22.879578+00:00"
     },
     "LEAS-7187": {
       "key": "LEAS-7187",
@@ -207924,7 +207924,7 @@
           "Inspección de salida"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:15.416839+00:00",
+      "fetched_at": "2026-12-01T22:40:23.486106+00:00",
       "presupuesto_status_raw": 1,
       "presupuesto_estado": "Aceptado",
       "factura": "SInv26-202602300",
@@ -210352,7 +210352,7 @@
           "Inspección de salida"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:13.547919+00:00",
+      "fetched_at": "2026-12-01T22:40:21.870136+00:00",
       "presupuesto_status_raw": 1,
       "presupuesto_estado": "Aceptado",
       "factura": "SInv26-202602415",
@@ -213795,8 +213795,8 @@
         ]
       ],
       "fetched_at": "2026-10-07T11:05:53.238558+00:00",
-      "presupuesto_status_raw": 0,
-      "presupuesto_estado": "Pendiente",
+      "presupuesto_status_raw": -1,
+      "presupuesto_estado": "Cancelado",
       "factura": "",
       "factura_importe": null,
       "factura_cobrado": null,
@@ -223091,7 +223091,7 @@
           "Inspección de salida"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:16.108887+00:00"
+      "fetched_at": "2026-12-01T22:40:23.919550+00:00"
     },
     "LEAS-7729": {
       "key": "LEAS-7729",
@@ -224546,14 +224546,14 @@
         ]
       ],
       "fetched_at": "2026-11-14T11:29:14.812567+00:00",
-      "presupuesto_status_raw": 0,
-      "presupuesto_estado": "Pendiente",
-      "factura": "",
-      "factura_importe": null,
-      "factura_cobrado": null,
-      "factura_pendiente": null,
-      "factura_estado": "",
-      "factura_fecha_venc": null
+      "presupuesto_status_raw": 1,
+      "presupuesto_estado": "Aceptado",
+      "factura": "SInv26-202602428",
+      "factura_importe": 992.2,
+      "factura_cobrado": 0.0,
+      "factura_pendiente": 992.2,
+      "factura_estado": "Vencido",
+      "factura_fecha_venc": 1795993200
     },
     "LEAS-7758": {
       "key": "LEAS-7758",
@@ -225659,8 +225659,8 @@
         ]
       ],
       "fetched_at": "2026-10-13T00:53:58.890080+00:00",
-      "presupuesto_status_raw": 0,
-      "presupuesto_estado": "Pendiente",
+      "presupuesto_status_raw": 1,
+      "presupuesto_estado": "Aceptado",
       "factura": "",
       "factura_importe": null,
       "factura_cobrado": null,
@@ -225867,7 +225867,7 @@
           "Pendiente confirmación presupuesto"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:16.580211+00:00",
+      "fetched_at": "2026-12-01T22:40:24.417747+00:00",
       "presupuesto_status_raw": 0,
       "presupuesto_estado": "Pendiente",
       "factura": "",
@@ -226979,7 +226979,7 @@
       "gestion": "Externa",
       "mantenimiento": "No",
       "presupuesto": "",
-      "ult_comentario": "2026-11-25 Alejandro Vicente — Gonzalo (vía panel, 10:05): PEDIMOS LOS DATOS BANCARIOS TODOS LOS DIAS Y NO DICEN NI MU Y LES DA IGUAL",
+      "ult_comentario": "2026-12-01 Alejandro Vicente — Gonzalo (vía panel, 09:40): NO DAN DATOS BANCARIOS",
       "transitions": [
         [
           "2026-10-12T14:02:35.084+0200",
@@ -227002,7 +227002,7 @@
           "Enviado a técnico externo"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:17.055953+00:00"
+      "fetched_at": "2026-12-01T22:40:21.379091+00:00"
     },
     "LEAS-7818": {
       "key": "LEAS-7818",
@@ -228131,7 +228131,7 @@
           "Inspección de salida"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:17.469112+00:00",
+      "fetched_at": "2026-12-01T22:40:24.822336+00:00",
       "presupuesto_status_raw": -1,
       "presupuesto_estado": "Cancelado",
       "factura": "",
@@ -229058,8 +229058,8 @@
         ]
       ],
       "fetched_at": "2026-11-18T01:08:16.814121+00:00",
-      "presupuesto_status_raw": 0,
-      "presupuesto_estado": "Pendiente",
+      "presupuesto_status_raw": -1,
+      "presupuesto_estado": "Cancelado",
       "factura": "",
       "factura_importe": null,
       "factura_cobrado": null,
@@ -229482,8 +229482,8 @@
         ]
       ],
       "fetched_at": "2026-10-21T09:22:49.232300+00:00",
-      "presupuesto_status_raw": 0,
-      "presupuesto_estado": "Pendiente",
+      "presupuesto_status_raw": 1,
+      "presupuesto_estado": "Aceptado",
       "factura": "",
       "factura_importe": null,
       "factura_cobrado": null,
@@ -229942,8 +229942,8 @@
         ]
       ],
       "fetched_at": "2026-11-17T01:56:53.281643+00:00",
-      "presupuesto_status_raw": 0,
-      "presupuesto_estado": "Pendiente",
+      "presupuesto_status_raw": -1,
+      "presupuesto_estado": "Cancelado",
       "factura": "",
       "factura_importe": null,
       "factura_cobrado": null,
@@ -230945,8 +230945,8 @@
         ]
       ],
       "fetched_at": "2026-11-06T12:08:05.958569+00:00",
-      "presupuesto_status_raw": 0,
-      "presupuesto_estado": "Pendiente",
+      "presupuesto_status_raw": -1,
+      "presupuesto_estado": "Cancelado",
       "factura": "",
       "factura_importe": null,
       "factura_cobrado": null,
@@ -232607,7 +232607,7 @@
           "En reparación"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:17.807195+00:00",
+      "fetched_at": "2026-12-01T22:40:25.247762+00:00",
       "presupuesto_status_raw": -1,
       "presupuesto_estado": "Cancelado",
       "factura": "",
@@ -236328,7 +236328,7 @@
       "cliente": "Centro unico Campania  Consola SRF00019 BS00019",
       "loc": "SS87, 87, 81025 Marcianise CE, Italia",
       "created": "2026-10-16T15:50:46.557+0200",
-      "current_status": "Pendiente confirmación presupuesto",
+      "current_status": "Inspección de salida",
       "tipo": "Otros",
       "bloq": "Sí",
       "susti": "Sí",
@@ -236338,8 +236338,8 @@
       "garantia": "Sí",
       "descripcion": "No succiona. Llegó sin BS. Depósito de filtro lleno. Depósito de refrigerante casi vacío.",
       "disparos": "",
-      "tec_taller": "",
-      "asignado": "Francisco Fernández Porrúa",
+      "tec_taller": "Gonzalo",
+      "asignado": "",
       "importe": 0.0,
       "tec_externo": "",
       "motivo": [],
@@ -236349,7 +236349,7 @@
       "gestion": "Interna",
       "mantenimiento": "No",
       "presupuesto": "E262322",
-      "ult_comentario": "2026-11-24 Francisco Fernández Porrúa — Sólo vino la consola, no la BS. viendo que tampoco llegó ésta en otro envío, se cierra el caso habiendo comprobado la consola con una BS de sustitución.",
+      "ult_comentario": "2026-12-01 Alejandro Vicente — Gonzalo (vía panel, 12:49): listo a la espera de enviar",
       "transitions": [
         [
           "2026-10-16T15:55:13.315+0200",
@@ -236400,9 +236400,24 @@
           "2026-11-24T13:09:35.518+0100",
           "Presupuesto preparado pendiente de enviar",
           "Pendiente confirmación presupuesto"
+        ],
+        [
+          "2026-12-01T12:49:11.826+0100",
+          "Pendiente confirmación presupuesto",
+          "Esperando inicio reparación"
+        ],
+        [
+          "2026-12-01T12:49:15.729+0100",
+          "Esperando inicio reparación",
+          "En reparación"
+        ],
+        [
+          "2026-12-01T13:31:33.748+0100",
+          "En reparación",
+          "Inspección de salida"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:18.195477+00:00",
+      "fetched_at": "2026-12-01T22:40:20.544325+00:00",
       "presupuesto_status_raw": -1,
       "presupuesto_estado": "Cancelado",
       "factura": "",
@@ -236521,7 +236536,7 @@
           "Devuelto a cliente"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:18.835019+00:00",
+      "fetched_at": "2026-12-01T22:40:25.682063+00:00",
       "presupuesto_status_raw": 1,
       "presupuesto_estado": "Aceptado",
       "factura": "SInv26-202602385",
@@ -239086,7 +239101,7 @@
           "Devuelto a cliente"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:19.260857+00:00",
+      "fetched_at": "2026-12-01T22:40:26.116261+00:00",
       "presupuesto_status_raw": -1,
       "presupuesto_estado": "Cancelado",
       "factura": "",
@@ -240497,7 +240512,7 @@
           "Devuelto a cliente"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:19.865336+00:00",
+      "fetched_at": "2026-12-01T22:40:26.490219+00:00",
       "presupuesto_status_raw": 1,
       "presupuesto_estado": "Aceptado",
       "factura": "SInv26-202602346",
@@ -241177,14 +241192,14 @@
         ]
       ],
       "fetched_at": "2026-11-14T11:29:04.147789+00:00",
-      "presupuesto_status_raw": 0,
-      "presupuesto_estado": "Pendiente",
-      "factura": "",
-      "factura_importe": null,
-      "factura_cobrado": null,
-      "factura_pendiente": null,
-      "factura_estado": "",
-      "factura_fecha_venc": null
+      "presupuesto_status_raw": 1,
+      "presupuesto_estado": "Aceptado",
+      "factura": "SInv26-202602419",
+      "factura_importe": 290.4,
+      "factura_cobrado": 0.0,
+      "factura_pendiente": 290.4,
+      "factura_estado": "Pendiente",
+      "factura_fecha_venc": 1796598000
     },
     "LEAS-8147": {
       "key": "LEAS-8147",
@@ -241781,7 +241796,7 @@
       "gestion": "Interna",
       "mantenimiento": "Sí",
       "presupuesto": "E262295",
-      "ult_comentario": "2026-11-27 Alejandro Vicente — Isaac (vía panel, 19:03): sigue igual",
+      "ult_comentario": "2026-12-01 Alejandro Vicente — Isaac (vía panel, 18:04): aceptado presupuesto",
       "transitions": [
         [
           "2026-10-26T17:11:54.374+0100",
@@ -241909,9 +241924,9 @@
           "Pendiente confirmación presupuesto"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:20.285286+00:00",
-      "presupuesto_status_raw": 0,
-      "presupuesto_estado": "Pendiente",
+      "fetched_at": "2026-12-01T22:40:19.594375+00:00",
+      "presupuesto_status_raw": 1,
+      "presupuesto_estado": "Aceptado",
       "factura": "",
       "factura_importe": null,
       "factura_cobrado": null,
@@ -242068,7 +242083,7 @@
       "gestion": "Interna",
       "mantenimiento": "Sí",
       "presupuesto": "E262251",
-      "ult_comentario": "2026-11-26 Alejandro Vicente — Isaac (vía panel, 17:56): sigue igual",
+      "ult_comentario": "2026-12-01 Alejandro Vicente — Isaac (vía panel, 11:42): esta en manos del comercial",
       "transitions": [
         [
           "2026-10-27T09:42:57.737+0100",
@@ -242121,7 +242136,7 @@
           "Pendiente confirmación presupuesto"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:20.908025+00:00",
+      "fetched_at": "2026-12-01T22:40:20.052127+00:00",
       "presupuesto_status_raw": 0,
       "presupuesto_estado": "Pendiente",
       "factura": "",
@@ -242365,7 +242380,7 @@
           "Devuelto a cliente"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:21.535004+00:00",
+      "fetched_at": "2026-12-01T22:40:26.890433+00:00",
       "presupuesto_status_raw": -1,
       "presupuesto_estado": "Cancelado",
       "factura": "",
@@ -242729,7 +242744,7 @@
           "En reparación"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:21.884874+00:00",
+      "fetched_at": "2026-12-01T22:40:27.652160+00:00",
       "presupuesto_status_raw": 1,
       "presupuesto_estado": "Aceptado",
       "factura": "SInv26-202602204",
@@ -243155,7 +243170,7 @@
           "Inspección de salida"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:22.587617+00:00"
+      "fetched_at": "2026-12-01T22:40:28.065073+00:00"
     },
     "LEAS-8196": {
       "key": "LEAS-8196",
@@ -243398,7 +243413,7 @@
       "gestion": "Interna",
       "mantenimiento": "Sí",
       "presupuesto": "E262229",
-      "ult_comentario": "2026-11-26 Alejandro Vicente — Borja (vía panel, 11:58): preguntamos de nuevo a SIn Vello a ver que quiere hacer la franquiciada",
+      "ult_comentario": "2026-12-01 Alejandro Vicente — Isaac (vía panel, 11:34): seguimos esperando respuesta del cliente",
       "transitions": [
         [
           "2026-10-28T19:04:27.418+0100",
@@ -243411,7 +243426,7 @@
           "Pendiente recogida"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:22.918810+00:00",
+      "fetched_at": "2026-12-01T22:40:19.154296+00:00",
       "presupuesto_status_raw": -1,
       "presupuesto_estado": "Cancelado",
       "factura": "",
@@ -243568,7 +243583,7 @@
       "gestion": "Interna",
       "mantenimiento": "Sí",
       "presupuesto": "E262364",
-      "ult_comentario": "2026-11-26 Alejandro Vicente — Isaac (vía panel, 17:48): asigno a fran",
+      "ult_comentario": "2026-12-01 Alejandro Vicente — Isaac (vía panel, 11:42): pensdiente de presupuesto",
       "transitions": [
         [
           "2026-10-29T11:00:27.176+0100",
@@ -243611,7 +243626,7 @@
           "Pendiente confirmación presupuesto"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:23.599032+00:00",
+      "fetched_at": "2026-12-01T22:40:18.323846+00:00",
       "presupuesto_status_raw": 0,
       "presupuesto_estado": "Pendiente",
       "factura": "",
@@ -243648,7 +243663,7 @@
       "gestion": "Interna",
       "mantenimiento": "No",
       "presupuesto": "",
-      "ult_comentario": "2026-11-19 Alejandro Vicente — Gonzalo (vía panel, 19:29): Se les pregunta",
+      "ult_comentario": "2026-12-01 Alejandro Vicente — Isaac (vía panel, 12:31): se les pregunta si se puede recoger",
       "transitions": [
         [
           "2026-10-28T12:48:37.990+0100",
@@ -243661,7 +243676,7 @@
           "Pendiente recogida"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:23.935694+00:00"
+      "fetched_at": "2026-12-01T22:40:18.750720+00:00"
     },
     "LEAS-8221": {
       "key": "LEAS-8221",
@@ -244146,7 +244161,7 @@
           "Pendiente confirmación presupuesto"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:24.398371+00:00",
+      "fetched_at": "2026-12-01T22:40:28.490899+00:00",
       "presupuesto_status_raw": 0,
       "presupuesto_estado": "Pendiente",
       "factura": "",
@@ -245873,14 +245888,14 @@
         ]
       ],
       "fetched_at": "2026-11-24T01:15:05.080921+00:00",
-      "presupuesto_status_raw": 0,
-      "presupuesto_estado": "Pendiente",
-      "factura": "",
-      "factura_importe": null,
-      "factura_cobrado": null,
-      "factura_pendiente": null,
-      "factura_estado": "",
-      "factura_fecha_venc": null
+      "presupuesto_status_raw": 1,
+      "presupuesto_estado": "Aceptado",
+      "factura": "SInv26-202602421",
+      "factura_importe": 964.98,
+      "factura_cobrado": 0.0,
+      "factura_pendiente": 964.98,
+      "factura_estado": "Pendiente",
+      "factura_fecha_venc": 1796598000
     },
     "LEAS-8293": {
       "key": "LEAS-8293",
@@ -245994,7 +246009,7 @@
           "Pendiente recogida"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:24.750118+00:00"
+      "fetched_at": "2026-12-01T22:40:28.893317+00:00"
     },
     "LEAS-8286": {
       "key": "LEAS-8286",
@@ -246017,13 +246032,19 @@
       "importe": 1373.35,
       "tec_externo": "",
       "motivo": [],
-      "cambios": [],
+      "cambios": [
+        "Limpieza interior y exterior",
+        "Llenado de depósito",
+        "Mejora de masas",
+        "Cambio de táctil + controlador",
+        "Cambio de control"
+      ],
       "gmap_url": "https://maps.app.goo.gl/q7eb2s8b1M5Fn7h66",
       "forma_resolucion": "Reparación en taller",
       "gestion": "Interna",
       "mantenimiento": "Sí",
       "presupuesto": "E262354",
-      "ult_comentario": "2026-11-26 Jonathan Zarauza — Equipo algo sucio y depósito d anticongelante algo vacío. Se realizaron 2 pruebas de temperatura de 4000 disparos y no ha saltado ningún fallo de temperatura, el diodo se encontraba en 23ºC y la puntera no pasaba los 0ºC al final de ambas pruebas. La nevera se encontraba siempre por debajo de los 4ºC.. Carcasa frontal rota en tuerca de sujeción superior izquierda. (Ver foto en nota interna). He pegado la tuerca con adhesivo epoxi. Versión de software 1.6.1.3 Durante la actualización de software se ha descubierto que el tactil de la pantalla funciona mal. También hay un problema con la actualización: hay comunicación con la placa de control cuando se ejecuta ConfigurationApp (al hacer el primer \"check handpiece\" da un false pero al hacer el segundo chequeo da true) pero al ejecutar 4Gshell no detecta la placa de control y da un error al leer el buffer. Se ha intentado cambiar de control, de buffer, de placa controladora del táctil y de cable HMI sin conseguir solucionar el problema. Se ha intentado también instalar el SSD y el control en otro equipo y configurar el software desde allí y da el mismo error de comunicación con la excepción de que en este equipo si lee el buffer a la primera). También he probado a pedir a un compañero que grabara el hex del control desde su PC por si se hubiera corrompido el archivo que uso yo, pero tampoco ha funcionado. Solicito que se asigne este equipo a otro técnico para ver si logra dar con el problema. Presupuestar: Cambio de carcasa frontal ( Opcional. Se ha pegado la pieza rota con el adhesivo usado para pegar los casquilos). Actualización software a 1.6.1.4. Cambio de pantalla y táctil Limpieza interior y exterior. Llenado depósito. revisión.",
+      "ult_comentario": "2026-12-01 Ernesto — Al limpiar el casquillo se ven grietas en el umbilical se retrocede el caso para revision",
       "transitions": [
         [
           "2026-11-03T09:41:27.793+0100",
@@ -246134,9 +246155,19 @@
           "2026-12-01T09:34:01.829+0100",
           "Esperando inicio reparación",
           "En reparación"
+        ],
+        [
+          "2026-12-01T11:34:16.526+0100",
+          "En reparación",
+          "Inspección de salida"
+        ],
+        [
+          "2026-12-01T15:51:57.763+0100",
+          "Inspección de salida",
+          "En reparación"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:10.479031+00:00",
+      "fetched_at": "2026-12-01T22:40:17.857523+00:00",
       "presupuesto_status_raw": 1,
       "presupuesto_estado": "Aceptado",
       "factura": "SInv26-202602403",
@@ -246588,7 +246619,7 @@
           "Esperando inicio reparación"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:25.161263+00:00"
+      "fetched_at": "2026-12-01T22:40:29.268440+00:00"
     },
     "LEAS-8312": {
       "key": "LEAS-8312",
@@ -247049,7 +247080,7 @@
           "Devuelto a cliente"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:25.549830+00:00",
+      "fetched_at": "2026-12-01T22:40:29.666313+00:00",
       "presupuesto_status_raw": -1,
       "presupuesto_estado": "Cancelado",
       "factura": "",
@@ -247397,7 +247428,7 @@
           "En reparación"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:25.890678+00:00"
+      "fetched_at": "2026-12-01T22:40:30.433932+00:00"
     },
     "LEAS-8320": {
       "key": "LEAS-8320",
@@ -248027,7 +248058,7 @@
       "cliente": "FAN Mallorca Shopping",
       "loc": "FAN Mallorca Shopping, Carrer del Cardenal Rossell, 168, local 7 (lo-8, Platja de Palma i Pla de Sant Jordi, 07007 Palma, Balearic Islands",
       "created": "2026-11-05T11:56:17.833+0100",
-      "current_status": "Esperando inicio reparación",
+      "current_status": "En reparación",
       "tipo": "Umbilical",
       "bloq": "Sí",
       "susti": "Sí",
@@ -248037,21 +248068,22 @@
       "garantia": "No",
       "descripcion": "Ha dado un par de veces Stop 6 , se le ha preguntado si tiene otra pieza de mano, después de ello nos enseña una foto del umbilical completamente roto",
       "disparos": 12215457.0,
-      "tec_taller": "",
+      "tec_taller": "Francisco Fernández Porrúa",
       "asignado": "Francisco Fernández Porrúa",
       "importe": 306.13,
       "tec_externo": "",
       "motivo": [],
       "cambios": [
         "Limpieza interior y exterior",
-        "Cambio de umbilical"
+        "Cambio de umbilical",
+        "Cambio switch de gatillo"
       ],
       "gmap_url": "https://maps.app.goo.gl/N7yTFCxjNM7PGVyi8",
       "forma_resolucion": "Reparación en taller",
       "gestion": "Interna",
       "mantenimiento": "Sí",
       "presupuesto": "E262367",
-      "ult_comentario": "2026-11-26 Alejandro Vicente — Isaac (vía panel, 17:52): asignada",
+      "ult_comentario": "2026-12-01 Alejandro Vicente — Gonzalo (vía panel, 12:17): En cola",
       "transitions": [
         [
           "2026-11-09T13:13:02.832+0100",
@@ -248097,9 +248129,24 @@
           "2026-11-30T13:41:47.332+0100",
           "Pendiente confirmación presupuesto",
           "Esperando inicio reparación"
+        ],
+        [
+          "2026-12-01T13:25:11.735+0100",
+          "Esperando inicio reparación",
+          "En reparación"
+        ],
+        [
+          "2026-12-01T13:27:24.377+0100",
+          "En reparación",
+          "Inspección de salida"
+        ],
+        [
+          "2026-12-01T14:42:02.328+0100",
+          "Inspección de salida",
+          "En reparación"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:26.516964+00:00",
+      "fetched_at": "2026-12-01T22:40:16.354748+00:00",
       "presupuesto_status_raw": -1,
       "presupuesto_estado": "Cancelado",
       "factura": "",
@@ -248338,7 +248385,7 @@
           "En cola taller"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:26.948364+00:00"
+      "fetched_at": "2026-12-01T22:40:30.953253+00:00"
     },
     "LEAS-8345": {
       "key": "LEAS-8345",
@@ -248424,7 +248471,7 @@
           "En reparación"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:27.359859+00:00",
+      "fetched_at": "2026-12-01T22:40:31.439072+00:00",
       "presupuesto_status_raw": -1,
       "presupuesto_estado": "Cancelado",
       "factura": "",
@@ -248440,7 +248487,7 @@
       "cliente": "Leaseir SAT  SUSTQUAD016",
       "loc": "calle michael faraday nº26 Nave 9 33211 Gijon (asturias)",
       "created": "2026-11-05T10:15:35.523+0100",
-      "current_status": "Esperando inicio reparación",
+      "current_status": "Inspección de salida",
       "tipo": "Umbilical",
       "bloq": "Sí",
       "susti": "No",
@@ -248450,8 +248497,8 @@
       "garantia": "No",
       "descripcion": "umbilical suelto",
       "disparos": 6866421.0,
-      "tec_taller": "",
-      "asignado": "Francisco Fernández Porrúa",
+      "tec_taller": "Francisco Fernández Porrúa",
+      "asignado": "",
       "importe": 306.13,
       "tec_externo": "",
       "motivo": [],
@@ -248521,9 +248568,19 @@
           "2026-11-30T13:31:29.301+0100",
           "Pendiente confirmación presupuesto",
           "Esperando inicio reparación"
+        ],
+        [
+          "2026-12-01T10:00:54.816+0100",
+          "Esperando inicio reparación",
+          "En reparación"
+        ],
+        [
+          "2026-12-01T10:01:08.496+0100",
+          "En reparación",
+          "Inspección de salida"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:09.941689+00:00",
+      "fetched_at": "2026-12-01T22:40:16.836946+00:00",
       "presupuesto_status_raw": -1,
       "presupuesto_estado": "Cancelado",
       "factura": "",
@@ -248662,7 +248719,7 @@
           "Inspección de salida"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:27.717534+00:00",
+      "fetched_at": "2026-12-01T22:40:31.888820+00:00",
       "presupuesto_status_raw": -1,
       "presupuesto_estado": "Cancelado",
       "factura": "",
@@ -248699,7 +248756,7 @@
       "gestion": "Interna",
       "mantenimiento": "No",
       "presupuesto": "",
-      "ult_comentario": "2026-11-26 Alejandro Vicente — Isaac (vía panel, 17:57): esta en colo de taller",
+      "ult_comentario": "2026-12-01 Alejandro Vicente — Gonzalo (vía panel, 12:17): En cola",
       "transitions": [
         [
           "2026-11-05T10:11:01.910+0100",
@@ -248727,7 +248784,7 @@
           "En cola taller"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:28.370768+00:00"
+      "fetched_at": "2026-12-01T22:40:17.319282+00:00"
     },
     "LEAS-8371": {
       "key": "LEAS-8371",
@@ -248844,7 +248901,7 @@
           "Devuelto a cliente"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:28.749836+00:00",
+      "fetched_at": "2026-12-01T22:40:32.280465+00:00",
       "presupuesto_status_raw": -1,
       "presupuesto_estado": "Cancelado",
       "factura": "",
@@ -248958,7 +249015,7 @@
       "presupuesto": "E262355",
       "ult_comentario": "2026-11-26 Alejandro Vicente — Cristina (vía panel, 16:25): esto no aplica: en cuanto se libere el técnico se pondrá con ello",
       "transitions": [],
-      "fetched_at": "2026-12-01T08:39:29.165763+00:00",
+      "fetched_at": "2026-12-01T22:40:32.778680+00:00",
       "presupuesto_status_raw": -1,
       "presupuesto_estado": "Cancelado",
       "factura": "",
@@ -249699,7 +249756,7 @@
           "Esperando inicio reparación"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:29.515844+00:00"
+      "fetched_at": "2026-12-01T22:40:33.220505+00:00"
     },
     "LEAS-8402": {
       "key": "LEAS-8402",
@@ -249730,7 +249787,7 @@
       "presupuesto": "",
       "ult_comentario": "",
       "transitions": [],
-      "fetched_at": "2026-12-01T08:39:29.822542+00:00"
+      "fetched_at": "2026-12-01T22:40:33.596950+00:00"
     },
     "LEAS-8398": {
       "key": "LEAS-8398",
@@ -249772,7 +249829,7 @@
           "Pendiente recogida"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:30.519912+00:00"
+      "fetched_at": "2026-12-01T22:40:34.073109+00:00"
     },
     "LEAS-8394": {
       "key": "LEAS-8394",
@@ -249854,7 +249911,7 @@
           "Pendiente confirmación presupuesto"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:31.375392+00:00",
+      "fetched_at": "2026-12-01T22:40:34.498345+00:00",
       "presupuesto_status_raw": 0,
       "presupuesto_estado": "Pendiente",
       "factura": "",
@@ -249956,15 +250013,15 @@
           "Inspección de salida"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:31.884364+00:00",
-      "presupuesto_status_raw": 0,
-      "presupuesto_estado": "Pendiente",
-      "factura": "",
-      "factura_importe": null,
-      "factura_cobrado": null,
-      "factura_pendiente": null,
-      "factura_estado": "",
-      "factura_fecha_venc": null
+      "fetched_at": "2026-12-01T22:40:35.022689+00:00",
+      "presupuesto_status_raw": 1,
+      "presupuesto_estado": "Aceptado",
+      "factura": "SInv26-202602424",
+      "factura_importe": 875.0,
+      "factura_cobrado": 0.0,
+      "factura_pendiente": 875.0,
+      "factura_estado": "Vencido",
+      "factura_fecha_venc": 1795993200
     },
     "LEAS-8388": {
       "key": "LEAS-8388",
@@ -251731,7 +251788,7 @@
           "En preparación presupuesto"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:32.389748+00:00"
+      "fetched_at": "2026-12-01T22:40:35.452758+00:00"
     },
     "LEAS-8456": {
       "key": "LEAS-8456",
@@ -251773,9 +251830,9 @@
           "Pendiente recogida"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:32.799676+00:00",
-      "presupuesto_status_raw": 0,
-      "presupuesto_estado": "Pendiente",
+      "fetched_at": "2026-12-01T22:40:36.379204+00:00",
+      "presupuesto_status_raw": -1,
+      "presupuesto_estado": "Cancelado",
       "factura": "",
       "factura_importe": null,
       "factura_cobrado": null,
@@ -251994,7 +252051,7 @@
           "Devuelto a cliente"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:33.231139+00:00",
+      "fetched_at": "2026-12-01T22:40:36.782826+00:00",
       "presupuesto_status_raw": -1,
       "presupuesto_estado": "Cancelado",
       "factura": "",
@@ -252204,7 +252261,7 @@
       "cliente": "Epil Point Pozzuoli",
       "loc": "Nápoles",
       "created": "2026-11-11T17:25:21.240+0100",
-      "current_status": "Finalizado técnico externo",
+      "current_status": "Finalizada",
       "tipo": "Revisión",
       "bloq": "No",
       "susti": "No",
@@ -252216,9 +252273,11 @@
       "disparos": 588144.0,
       "tec_taller": "",
       "asignado": "Jesús Fernández Porrúa",
-      "importe": "",
+      "importe": 490.0,
       "tec_externo": "Leaseir",
-      "motivo": [],
+      "motivo": [
+        "Revisión anual"
+      ],
       "cambios": [
         "Limpieza interior y exterior",
         "Mejora de masas",
@@ -252231,7 +252290,7 @@
       "forma_resolucion": "Técnico externo",
       "gestion": "Externa",
       "mantenimiento": "No",
-      "presupuesto": "",
+      "presupuesto": "E262385",
       "ult_comentario": "",
       "transitions": [
         [
@@ -252258,9 +252317,22 @@
           "2026-11-11T19:00:14.400+0100",
           "Enviado a técnico externo",
           "Finalizado técnico externo"
+        ],
+        [
+          "2026-12-01T19:29:52.081+0100",
+          "Finalizado técnico externo",
+          "Finalizada"
         ]
       ],
-      "fetched_at": "2026-11-12T00:55:03.541280+00:00"
+      "fetched_at": "2026-12-01T22:40:15.956699+00:00",
+      "presupuesto_status_raw": 0,
+      "presupuesto_estado": "Pendiente",
+      "factura": "",
+      "factura_importe": null,
+      "factura_cobrado": null,
+      "factura_pendiente": null,
+      "factura_estado": "",
+      "factura_fecha_venc": null
     },
     "LEAS-8464": {
       "key": "LEAS-8464",
@@ -252453,7 +252525,7 @@
       "cliente": "Zugan Tolosa",
       "loc": "Kalea, Dolare Kalea, 1, BAJO, 20200 Beasain, Gipuzkoa",
       "created": "2026-11-12T12:45:22.560+0100",
-      "current_status": "En reparación",
+      "current_status": "Inspección de salida",
       "tipo": "Umbilical",
       "bloq": "No",
       "susti": "Sí",
@@ -252464,11 +252536,18 @@
       "descripcion": "umbilical suelto por la parte de la pistola",
       "disparos": 5736784.0,
       "tec_taller": "Iván Lozano Fernández",
-      "asignado": "Iván Lozano Fernández",
+      "asignado": "",
       "importe": 1936.0,
       "tec_externo": "",
       "motivo": [],
-      "cambios": [],
+      "cambios": [
+        "Limpieza interior y exterior",
+        "Cambio de umbilical",
+        "Lanyard",
+        "Cambio switch de gatillo",
+        "Casquillo nuevo",
+        "Otros"
+      ],
       "gmap_url": "https://maps.app.goo.gl/7APEXgpFRDxGA61cA",
       "forma_resolucion": "Reparación en taller",
       "gestion": "Interna",
@@ -252535,16 +252614,21 @@
           "2026-11-30T14:22:34.696+0100",
           "Esperando inicio reparación",
           "En reparación"
+        ],
+        [
+          "2026-12-01T10:07:18.290+0100",
+          "En reparación",
+          "Inspección de salida"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:33.902936+00:00",
+      "fetched_at": "2026-12-01T22:40:15.633046+00:00",
       "presupuesto_status_raw": 1,
       "presupuesto_estado": "Aceptado",
       "factura": "SInv26-202602417",
       "factura_importe": 1936.0,
-      "factura_cobrado": 0.0,
-      "factura_pendiente": 1936.0,
-      "factura_estado": "Vencido",
+      "factura_cobrado": 1936.0,
+      "factura_pendiente": 0.0,
+      "factura_estado": "Cobrado",
       "factura_fecha_venc": 1796079600
     },
     "LEAS-8477": {
@@ -253051,7 +253135,7 @@
           "Enviado a técnico externo"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:34.264584+00:00"
+      "fetched_at": "2026-12-01T22:40:37.162837+00:00"
     },
     "LEAS-8486": {
       "key": "LEAS-8486",
@@ -253677,7 +253761,7 @@
       "presupuesto": "",
       "ult_comentario": "2026-11-27 Alejandro Vicente — Isaac (vía panel, 19:13): aun sigue igual",
       "transitions": [],
-      "fetched_at": "2026-12-01T08:39:34.618037+00:00"
+      "fetched_at": "2026-12-01T22:40:37.891920+00:00"
     },
     "LEAS-8493": {
       "key": "LEAS-8493",
@@ -253685,7 +253769,7 @@
       "cliente": "SinVello Zaragoza Goya",
       "loc": "C. del Arzobispo Doménech, 21, 50006 Zaragoza",
       "created": "2026-11-13T09:55:35.148+0100",
-      "current_status": "Pendiente confirmación presupuesto",
+      "current_status": "En reparación",
       "tipo": "Gatillo",
       "bloq": "Sí",
       "susti": "Sí",
@@ -253695,7 +253779,7 @@
       "garantia": "Sí",
       "descripcion": "Me comenta la tecnico que el gatillo se quedaba presionado y disparaba solo y ahora no le deja desbloquear para poder disparar con el laser.",
       "disparos": 3396347.0,
-      "tec_taller": "Isaac Sanchez",
+      "tec_taller": "Francisco Fernández Porrúa",
       "asignado": "Francisco Fernández Porrúa",
       "importe": 1536.7,
       "tec_externo": "",
@@ -253862,17 +253946,27 @@
           "2026-11-25T16:33:56.158+0100",
           "Presupuesto preparado pendiente de enviar",
           "Pendiente confirmación presupuesto"
+        ],
+        [
+          "2026-12-01T12:16:49.612+0100",
+          "Pendiente confirmación presupuesto",
+          "Esperando inicio reparación"
+        ],
+        [
+          "2026-12-01T14:51:09.703+0100",
+          "Esperando inicio reparación",
+          "En reparación"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:34.939914+00:00",
-      "presupuesto_status_raw": 0,
-      "presupuesto_estado": "Pendiente",
-      "factura": "",
-      "factura_importe": null,
-      "factura_cobrado": null,
-      "factura_pendiente": null,
-      "factura_estado": "",
-      "factura_fecha_venc": null
+      "fetched_at": "2026-12-01T22:40:14.830608+00:00",
+      "presupuesto_status_raw": 1,
+      "presupuesto_estado": "Aceptado",
+      "factura": "SInv26-202602431",
+      "factura_importe": 707.85,
+      "factura_cobrado": 0.0,
+      "factura_pendiente": 707.85,
+      "factura_estado": "Vencido",
+      "factura_fecha_venc": 1796079600
     },
     "LEAS-8492": {
       "key": "LEAS-8492",
@@ -253943,7 +254037,7 @@
       "cliente": "Epil Point Caserta",
       "loc": "Nápoles",
       "created": "2026-11-13T16:05:17.791+0100",
-      "current_status": "Finalizado técnico externo",
+      "current_status": "Finalizada",
       "tipo": "Revisión",
       "bloq": "No",
       "susti": "No",
@@ -253955,9 +254049,11 @@
       "disparos": 1092957.0,
       "tec_taller": "",
       "asignado": "Jesús Fernández Porrúa",
-      "importe": "",
+      "importe": 490.0,
       "tec_externo": "Leaseir",
-      "motivo": [],
+      "motivo": [
+        "Revisión anual"
+      ],
       "cambios": [
         "Limpieza interior y exterior",
         "Mejora de masas",
@@ -253969,7 +254065,7 @@
       "forma_resolucion": "Técnico externo",
       "gestion": "Externa",
       "mantenimiento": "No",
-      "presupuesto": "",
+      "presupuesto": "E262386",
       "ult_comentario": "",
       "transitions": [
         [
@@ -253996,9 +254092,22 @@
           "2026-11-13T18:52:57.784+0100",
           "Enviado a técnico externo",
           "Finalizado técnico externo"
+        ],
+        [
+          "2026-12-01T19:34:03.981+0100",
+          "Finalizado técnico externo",
+          "Finalizada"
         ]
       ],
-      "fetched_at": "2026-11-14T11:28:43.142277+00:00"
+      "fetched_at": "2026-12-01T22:40:14.152135+00:00",
+      "presupuesto_status_raw": 0,
+      "presupuesto_estado": "Pendiente",
+      "factura": "",
+      "factura_importe": null,
+      "factura_cobrado": null,
+      "factura_pendiente": null,
+      "factura_estado": "",
+      "factura_fecha_venc": null
     },
     "LEAS-8506": {
       "key": "LEAS-8506",
@@ -254006,7 +254115,7 @@
       "cliente": "Epil Point Caserta",
       "loc": "Nápoles",
       "created": "2026-11-13T15:23:31.688+0100",
-      "current_status": "Finalizado técnico externo",
+      "current_status": "Finalizada",
       "tipo": "Revisión",
       "bloq": "No",
       "susti": "No",
@@ -254018,9 +254127,11 @@
       "disparos": 1092957.0,
       "tec_taller": "",
       "asignado": "Jesús Fernández Porrúa",
-      "importe": "",
+      "importe": 490.0,
       "tec_externo": "Leaseir",
-      "motivo": [],
+      "motivo": [
+        "Revisión anual"
+      ],
       "cambios": [
         "Limpieza interior y exterior",
         "Mejora de masas",
@@ -254032,7 +254143,7 @@
       "forma_resolucion": "Técnico externo",
       "gestion": "Externa",
       "mantenimiento": "No",
-      "presupuesto": "",
+      "presupuesto": "E262387",
       "ult_comentario": "",
       "transitions": [
         [
@@ -254059,9 +254170,22 @@
           "2026-11-13T18:52:42.626+0100",
           "Enviado a técnico externo",
           "Finalizado técnico externo"
+        ],
+        [
+          "2026-12-01T19:36:47.876+0100",
+          "Finalizado técnico externo",
+          "Finalizada"
         ]
       ],
-      "fetched_at": "2026-11-17T01:56:34.568169+00:00"
+      "fetched_at": "2026-12-01T22:40:14.493222+00:00",
+      "presupuesto_status_raw": 0,
+      "presupuesto_estado": "Pendiente",
+      "factura": "",
+      "factura_importe": null,
+      "factura_cobrado": null,
+      "factura_pendiente": null,
+      "factura_estado": "",
+      "factura_fecha_venc": null
     },
     "LEAS-8510": {
       "key": "LEAS-8510",
@@ -254302,7 +254426,7 @@
       "cliente": "Helena Cordero",
       "loc": "Avda de mirat 9 37002 Salamanca",
       "created": "2026-11-16T12:35:32.637+0100",
-      "current_status": "Gestionado transporte",
+      "current_status": "Pendiente asignar técnico",
       "tipo": "Revisión",
       "bloq": "Sí",
       "susti": "Sí",
@@ -254323,7 +254447,7 @@
       "gestion": "Interna",
       "mantenimiento": "Sí",
       "presupuesto": "",
-      "ult_comentario": "2026-11-27 Alejandro Vicente — Isaac (vía panel, 18:47): ya llego la sustitución y pedimos la recogida",
+      "ult_comentario": "2026-12-01 Alejandro Vicente — Isaac (vía panel, 11:35): esta haciendo la entrada Ernesto",
       "transitions": [
         [
           "2026-11-16T12:36:30.252+0100",
@@ -254349,9 +254473,14 @@
           "2026-11-27T10:44:56.089+0100",
           "Pendiente recogida",
           "Gestionado transporte"
+        ],
+        [
+          "2026-12-01T11:45:23.766+0100",
+          "Gestionado transporte",
+          "Pendiente asignar técnico"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:35.365267+00:00"
+      "fetched_at": "2026-12-01T22:40:13.293407+00:00"
     },
     "LEAS-8515": {
       "key": "LEAS-8515",
@@ -254431,7 +254560,7 @@
       "cliente": "Elha Valdemoro",
       "loc": "C. Estrella de Elola, 43, 28341 Valdemoro, Madrid",
       "created": "2026-11-16T10:09:20.852+0100",
-      "current_status": "Finalizado técnico externo",
+      "current_status": "Finalizada",
       "tipo": "Umbilical",
       "bloq": "No",
       "susti": "No",
@@ -254440,19 +254569,21 @@
       "hp": "H00872",
       "garantia": "Sí",
       "descripcion": "El umbilical se ha roto, ponemos esparadrapo de momento",
-      "disparos": "",
+      "disparos": 0.0,
       "tec_taller": "",
       "asignado": "",
-      "importe": "",
+      "importe": 0.0,
       "tec_externo": "Innet",
-      "motivo": [],
+      "motivo": [
+        "Reparación de umbilical"
+      ],
       "cambios": [],
       "gmap_url": "https://www.google.com/maps/place/Elha+Laser+Center+Valdemoro/@40.1922483,-3.6773424,17z/data=!3m1!4b1!4m6!3m5!1s0xd421f3be667693d:0xa1ff4af559a6f82b!8m2!3d40.1922442!4d-3.6747675!16s%2Fg%2F11xdb6_n8z?authuser=0",
       "forma_resolucion": "Técnico externo",
       "gestion": "Externa",
       "mantenimiento": "No",
-      "presupuesto": "",
-      "ult_comentario": "2026-11-19 Alejandro Vicente — Isaac (vía panel, 15:56): se reclama a Innet",
+      "presupuesto": "E262374",
+      "ult_comentario": "2026-12-01 Gonzalo",
       "transitions": [
         [
           "2026-11-16T13:47:28.412+0100",
@@ -254478,9 +254609,22 @@
           "2026-11-27T10:40:43.403+0100",
           "Enviado a técnico externo",
           "Finalizado técnico externo"
+        ],
+        [
+          "2026-12-01T11:54:12.704+0100",
+          "Finalizado técnico externo",
+          "Finalizada"
         ]
       ],
-      "fetched_at": "2026-11-28T01:34:03.723633+00:00"
+      "fetched_at": "2026-12-01T22:40:13.742842+00:00",
+      "presupuesto_status_raw": -1,
+      "presupuesto_estado": "Cancelado",
+      "factura": "",
+      "factura_importe": null,
+      "factura_cobrado": null,
+      "factura_pendiente": null,
+      "factura_estado": "",
+      "factura_fecha_venc": null
     },
     "LEAS-8512": {
       "key": "LEAS-8512",
@@ -254745,7 +254889,7 @@
           "Enviado a técnico externo"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:35.710371+00:00"
+      "fetched_at": "2026-12-01T22:40:38.451908+00:00"
     },
     "LEAS-8535": {
       "key": "LEAS-8535",
@@ -254989,7 +255133,7 @@
       "cliente": "Belenus Chile",
       "loc": "Rosario Nte 24, 7560942 Las Condes, Región Metropolitana, Chile",
       "created": "2026-11-17T10:39:37.806+0100",
-      "current_status": "En cola taller",
+      "current_status": "En preparación presupuesto",
       "tipo": "Puntera - Zafiro",
       "bloq": "No",
       "susti": "No",
@@ -255010,7 +255154,7 @@
       "gestion": "Interna",
       "mantenimiento": "Sí",
       "presupuesto": "",
-      "ult_comentario": "2026-11-26 Alejandro Vicente — Borja (vía panel, 12:26): en gijon en reparto arreglado link",
+      "ult_comentario": "2026-12-01 Alejandro Vicente — Gonzalo (vía panel, 12:17): En cola",
       "transitions": [
         [
           "2026-11-17T10:40:19.333+0100",
@@ -255036,9 +255180,14 @@
           "2026-11-30T09:18:16.189+0100",
           "Pendiente asignar técnico",
           "En cola taller"
+        ],
+        [
+          "2026-12-01T14:42:11.007+0100",
+          "En cola taller",
+          "En preparación presupuesto"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:36.308965+00:00"
+      "fetched_at": "2026-12-01T22:40:12.801338+00:00"
     },
     "LEAS-8530": {
       "key": "LEAS-8530",
@@ -255175,7 +255324,7 @@
       "cliente": "Belenus Chile",
       "loc": "Rosario Nte 24, 7560942 Las Condes, Región Metropolitana, Chile",
       "created": "2026-11-17T12:21:51.128+0100",
-      "current_status": "En cola taller",
+      "current_status": "En preparación presupuesto",
       "tipo": "Stop",
       "bloq": "No",
       "susti": "No",
@@ -255196,7 +255345,7 @@
       "gestion": "Interna",
       "mantenimiento": "No",
       "presupuesto": "",
-      "ult_comentario": "2026-11-26 Alejandro Vicente — Borja (vía panel, 12:26): en gijon en reparto arreglado link",
+      "ult_comentario": "2026-12-01 Alejandro Vicente — Gonzalo (vía panel, 12:17): En cola",
       "transitions": [
         [
           "2026-11-17T12:24:24.033+0100",
@@ -255222,9 +255371,14 @@
           "2026-11-30T09:18:07.043+0100",
           "Pendiente asignar técnico",
           "En cola taller"
+        ],
+        [
+          "2026-12-01T14:42:14.782+0100",
+          "En cola taller",
+          "En preparación presupuesto"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:36.679329+00:00"
+      "fetched_at": "2026-12-01T22:40:12.400536+00:00"
     },
     "LEAS-8548": {
       "key": "LEAS-8548",
@@ -255232,18 +255386,18 @@
       "cliente": "SinVello Torrejon de Ardoz",
       "loc": "C. Mármol, 13, Local Bajo, 28850 Torrejón de Ardoz, Madrid",
       "created": "2026-11-17T17:57:18.194+0100",
-      "current_status": "Gestionado transporte",
+      "current_status": "En cola taller",
       "tipo": "Temperatura",
       "bloq": "No",
       "susti": "Sí",
-      "fventa": "",
-      "consola": "c00402",
-      "hp": "h00402",
+      "fventa": "2024-03-15",
+      "consola": "C00402",
+      "hp": "H00402",
       "garantia": "No",
       "descripcion": "En mitad de sesion se les para muy de continuo, sobre todo en cuerpos completos. Adjunto foto",
       "disparos": "",
       "tec_taller": "",
-      "asignado": "",
+      "asignado": "Jonathan Zarauza",
       "importe": "",
       "tec_externo": "",
       "motivo": [],
@@ -255253,7 +255407,7 @@
       "gestion": "Interna",
       "mantenimiento": "Sí",
       "presupuesto": "",
-      "ult_comentario": "2026-11-27 Alejandro Vicente — Gonzalo (vía panel, 17:15): 26/11/2026 18:14 Recogida realizada Madrid. La tiene que entregar en Gijón",
+      "ult_comentario": "2026-12-01 Alejandro Vicente — Isaac (vía panel, 11:35): esta haciendo la entrada ernesto",
       "transitions": [
         [
           "2026-11-17T17:58:55.574+0100",
@@ -255269,9 +255423,19 @@
           "2026-11-23T10:26:19.739+0100",
           "Pendiente recogida",
           "Gestionado transporte"
+        ],
+        [
+          "2026-12-01T11:53:43.938+0100",
+          "Gestionado transporte",
+          "Pendiente asignar técnico"
+        ],
+        [
+          "2026-12-01T12:20:03.618+0100",
+          "Pendiente asignar técnico",
+          "En cola taller"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:37.076837+00:00"
+      "fetched_at": "2026-12-01T22:40:11.270182+00:00"
     },
     "LEAS-8547": {
       "key": "LEAS-8547",
@@ -255279,7 +255443,7 @@
       "cliente": "Sinvello Valladolid",
       "loc": "C. José María Lacort, 9, 47002 Valladolid",
       "created": "2026-11-17T16:57:58.014+0100",
-      "current_status": "Gestionado transporte",
+      "current_status": "En cola taller",
       "tipo": "Stop",
       "bloq": "Sí",
       "susti": "Sí",
@@ -255290,7 +255454,7 @@
       "descripcion": "Les aparece STOP 8 nada mas iniciar el equipo. Persiste aun reiniciando y todo.",
       "disparos": "",
       "tec_taller": "",
-      "asignado": "",
+      "asignado": "Iván Lozano Fernández",
       "importe": "",
       "tec_externo": "",
       "motivo": [],
@@ -255300,7 +255464,7 @@
       "gestion": "Interna",
       "mantenimiento": "Sí",
       "presupuesto": "",
-      "ult_comentario": "2026-11-27 Alejandro Vicente — Gonzalo (vía panel, 17:14): LLega el lunes",
+      "ult_comentario": "2026-12-01 Alejandro Vicente — Isaac (vía panel, 11:34): esta haciendo la entrada Ernesto",
       "transitions": [
         [
           "2026-11-17T19:01:39.490+0100",
@@ -255316,9 +255480,19 @@
           "2026-11-23T10:34:35.308+0100",
           "Pendiente recogida",
           "Gestionado transporte"
+        ],
+        [
+          "2026-12-01T11:48:52.187+0100",
+          "Gestionado transporte",
+          "Pendiente asignar técnico"
+        ],
+        [
+          "2026-12-01T12:20:37.460+0100",
+          "Pendiente asignar técnico",
+          "En cola taller"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:37.433609+00:00"
+      "fetched_at": "2026-12-01T22:40:12.004382+00:00"
     },
     "LEAS-8546": {
       "key": "LEAS-8546",
@@ -255395,7 +255569,7 @@
           "Pendiente recogida"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:38.046858+00:00"
+      "fetched_at": "2026-12-01T22:40:38.941087+00:00"
     },
     "LEAS-8544": {
       "key": "LEAS-8544",
@@ -255504,7 +255678,7 @@
           "Gestionado transporte"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:38.418359+00:00"
+      "fetched_at": "2026-12-01T22:40:39.562985+00:00"
     },
     "LEAS-8560": {
       "key": "LEAS-8560",
@@ -255743,7 +255917,7 @@
           "Enviado a técnico externo"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:38.781466+00:00"
+      "fetched_at": "2026-12-01T22:40:39.911743+00:00"
     },
     "LEAS-8554": {
       "key": "LEAS-8554",
@@ -255772,7 +255946,7 @@
       "gestion": "Interna",
       "mantenimiento": "Sí",
       "presupuesto": "",
-      "ult_comentario": "2026-12-01 Alejandro Vicente — Gonzalo (vía panel, 09:38): En transito",
+      "ult_comentario": "2026-12-01 Alejandro Vicente — Isaac (vía panel, 19:55): le pregunto a Ernesto",
       "transitions": [
         [
           "2026-11-18T09:47:11.173+0100",
@@ -255790,7 +255964,7 @@
           "Gestionado transporte"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:09.346735+00:00"
+      "fetched_at": "2026-12-01T22:40:10.875454+00:00"
     },
     "LEAS-8567": {
       "key": "LEAS-8567",
@@ -255920,7 +256094,7 @@
       "cliente": "SinVello! Zaragoza",
       "loc": "C/ Espoz y Mina, 29, Zaragoza",
       "created": "2026-11-18T16:16:06.955+0100",
-      "current_status": "Finalizado técnico externo",
+      "current_status": "Finalizada",
       "tipo": "Umbilical",
       "bloq": "No",
       "susti": "Sí",
@@ -255929,18 +256103,20 @@
       "hp": "H00745",
       "garantia": "No",
       "descripcion": "Umbilical suelto.",
-      "disparos": "",
+      "disparos": 0.0,
       "tec_taller": "",
       "asignado": "",
-      "importe": "",
+      "importe": 266.2,
       "tec_externo": "GEE",
-      "motivo": [],
+      "motivo": [
+        "Reparación de umbilical"
+      ],
       "cambios": [],
       "gmap_url": "https://www.google.com/maps/search/?api=1&query=SinVello!%20Zaragoza%2C%20C%2F%20Espoz%20y%20Mina%2C%2029%2C%20Zaragoza",
       "forma_resolucion": "Técnico externo",
       "gestion": "Externa",
       "mantenimiento": "Sí",
-      "presupuesto": "",
+      "presupuesto": "E262377",
       "ult_comentario": "2026-11-25 Gonzalo",
       "transitions": [
         [
@@ -255982,9 +256158,22 @@
           "2026-11-25T14:04:16.748+0100",
           "Enviado a técnico externo",
           "Finalizado técnico externo"
+        ],
+        [
+          "2026-12-01T12:39:30.372+0100",
+          "Finalizado técnico externo",
+          "Finalizada"
         ]
       ],
-      "fetched_at": "2026-11-26T01:53:53.109905+00:00"
+      "fetched_at": "2026-12-01T22:40:10.461740+00:00",
+      "presupuesto_status_raw": 1,
+      "presupuesto_estado": "Aceptado",
+      "factura": "SInv26-202602429",
+      "factura_importe": 242.0,
+      "factura_cobrado": 0.0,
+      "factura_pendiente": 242.0,
+      "factura_estado": "Vencido",
+      "factura_fecha_venc": 1796079600
     },
     "LEAS-8574": {
       "key": "LEAS-8574",
@@ -255992,7 +256181,7 @@
       "cliente": "Elha Calassanç Durán",
       "loc": "Carrer de Calassanç Duran, 44-46, Baixos, 08203 Sabadell, Barcelona",
       "created": "2026-11-18T20:17:56.283+0100",
-      "current_status": "Finalizado técnico externo",
+      "current_status": "Finalizada",
       "tipo": "Otros",
       "bloq": "No",
       "susti": "No",
@@ -256001,18 +256190,20 @@
       "hp": "40150",
       "garantia": "No",
       "descripcion": "Se necesita poner arandela con cuerdecita para la muñeca",
-      "disparos": "",
+      "disparos": 9999636.0,
       "tec_taller": "",
       "asignado": "",
-      "importe": "",
+      "importe": 399.3,
       "tec_externo": "Carlos Mora",
-      "motivo": [],
+      "motivo": [
+        "Otros"
+      ],
       "cambios": [],
       "gmap_url": "https://maps.app.goo.gl/GjBTrcaYfMkroFiY9",
       "forma_resolucion": "Técnico externo",
       "gestion": "Externa",
       "mantenimiento": "No",
-      "presupuesto": "",
+      "presupuesto": "E262372",
       "ult_comentario": "2026-11-30 Gonzalo",
       "transitions": [
         [
@@ -256039,9 +256230,22 @@
           "2026-11-30T18:26:29.729+0100",
           "Enviado a técnico externo",
           "Finalizado técnico externo"
+        ],
+        [
+          "2026-12-01T09:43:22.985+0100",
+          "Finalizado técnico externo",
+          "Finalizada"
         ]
       ],
-      "fetched_at": "2026-12-01T04:15:32.564538+00:00"
+      "fetched_at": "2026-12-01T22:40:10.037522+00:00",
+      "presupuesto_status_raw": 1,
+      "presupuesto_estado": "Aceptado",
+      "factura": "",
+      "factura_importe": null,
+      "factura_cobrado": null,
+      "factura_pendiente": null,
+      "factura_estado": "",
+      "factura_fecha_venc": null
     },
     "LEAS-8572": {
       "key": "LEAS-8572",
@@ -256101,7 +256305,7 @@
       "cliente": "Elha Comercio",
       "loc": "C. del Comercio, 3, Retiro, 28007 Madrid",
       "created": "2026-11-19T09:36:43.499+0100",
-      "current_status": "Enviado a técnico externo",
+      "current_status": "Finalizado técnico externo",
       "tipo": "Otros",
       "bloq": "No",
       "susti": "No",
@@ -256122,7 +256326,7 @@
       "gestion": "Externa",
       "mantenimiento": "No",
       "presupuesto": "",
-      "ult_comentario": "2026-11-26 Alejandro Vicente — Isaac (vía panel, 17:54): se reclama al tecnico",
+      "ult_comentario": "2026-12-01 Gonzalo",
       "transitions": [
         [
           "2026-11-19T11:38:31.979+0100",
@@ -256143,9 +256347,14 @@
           "2026-11-19T11:42:26.097+0100",
           "Esperando respuesta cliente a presupuesto",
           "Enviado a técnico externo"
+        ],
+        [
+          "2026-12-01T12:08:51.029+0100",
+          "Enviado a técnico externo",
+          "Finalizado técnico externo"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:39.361090+00:00"
+      "fetched_at": "2026-12-01T22:40:09.636005+00:00"
     },
     "LEAS-8575": {
       "key": "LEAS-8575",
@@ -256276,7 +256485,7 @@
           "En cola taller"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:39.694579+00:00"
+      "fetched_at": "2026-12-01T22:40:40.290114+00:00"
     },
     "LEAS-8587": {
       "key": "LEAS-8587",
@@ -256328,7 +256537,7 @@
           "Pendiente asignar técnico"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:40.128360+00:00"
+      "fetched_at": "2026-12-01T22:40:40.730485+00:00"
     },
     "LEAS-8586": {
       "key": "LEAS-8586",
@@ -256395,7 +256604,7 @@
           "En cola taller"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:40.454174+00:00"
+      "fetched_at": "2026-12-01T22:40:41.132101+00:00"
     },
     "LEAS-8585": {
       "key": "LEAS-8585",
@@ -256437,7 +256646,7 @@
           "Pendiente recogida"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:41.081798+00:00"
+      "fetched_at": "2026-12-01T22:40:41.562010+00:00"
     },
     "LEAS-8580": {
       "key": "LEAS-8580",
@@ -256550,7 +256759,7 @@
       "presupuesto": "",
       "ult_comentario": "2026-11-27 Alejandro Vicente — Gonzalo (vía panel, 17:53): No tiene plan ya que estamos a la espera de más noticias",
       "transitions": [],
-      "fetched_at": "2026-12-01T08:39:41.428218+00:00"
+      "fetched_at": "2026-12-01T22:40:42.021891+00:00"
     },
     "LEAS-8597": {
       "key": "LEAS-8597",
@@ -256558,7 +256767,7 @@
       "cliente": "Centro Unico Campania",
       "loc": "SS87, 87, 81025 Marcianise CE, Italia",
       "created": "2026-11-19T17:56:14.991+0100",
-      "current_status": "Recepcionado SAT",
+      "current_status": "Cancelado",
       "tipo": "Stop",
       "bloq": "Sí",
       "susti": "Sí",
@@ -256600,9 +256809,19 @@
           "2026-11-30T17:25:38.724+0100",
           "Abierto",
           "Recepcionado SAT"
+        ],
+        [
+          "2026-12-01T11:15:39.831+0100",
+          "Recepcionado SAT",
+          "Abierto"
+        ],
+        [
+          "2026-12-01T11:15:52.978+0100",
+          "Abierto",
+          "Cancelado"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:42.058325+00:00"
+      "fetched_at": "2026-12-01T22:40:09.217263+00:00"
     },
     "LEAS-8595": {
       "key": "LEAS-8595",
@@ -256713,7 +256932,7 @@
           "Inspección de salida"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:42.488881+00:00",
+      "fetched_at": "2026-12-01T22:40:42.397961+00:00",
       "presupuesto_status_raw": 1,
       "presupuesto_estado": "Aceptado",
       "factura": "SInv26-202602408",
@@ -256826,8 +257045,8 @@
         ]
       ],
       "fetched_at": "2026-11-27T01:51:50.091035+00:00",
-      "presupuesto_status_raw": 0,
-      "presupuesto_estado": "Pendiente",
+      "presupuesto_status_raw": -1,
+      "presupuesto_estado": "Cancelado",
       "factura": "",
       "factura_importe": null,
       "factura_cobrado": null,
@@ -256880,7 +257099,7 @@
           "Gestionado transporte"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:42.785993+00:00"
+      "fetched_at": "2026-12-01T22:40:42.768360+00:00"
     },
     "LEAS-8617": {
       "key": "LEAS-8617",
@@ -256888,7 +257107,7 @@
       "cliente": "SinVello! Madrid - Rosas",
       "loc": "Calle Suecia ,8, Madrid",
       "created": "2026-11-20T13:09:51.782+0100",
-      "current_status": "Finalizado técnico externo",
+      "current_status": "Finalizada",
       "tipo": "Umbilical",
       "bloq": "No",
       "susti": "No",
@@ -256897,19 +257116,21 @@
       "hp": "H00556",
       "garantia": "No",
       "descripcion": "Umbilical suelto",
-      "disparos": "",
+      "disparos": 5861700.0,
       "tec_taller": "",
       "asignado": "",
-      "importe": "",
+      "importe": 242.0,
       "tec_externo": "Innet",
-      "motivo": [],
+      "motivo": [
+        "Reparación de umbilical"
+      ],
       "cambios": [],
       "gmap_url": "https://www.google.com/maps/search/?api=1&query=SinVello!%20Madrid%20-%20Rosas%2C%20Calle%20Suecia%20%2C8%2C%20Madrid",
       "forma_resolucion": "Técnico externo",
       "gestion": "Externa",
       "mantenimiento": "Sí",
-      "presupuesto": "E262307",
-      "ult_comentario": "2026-11-25 Gonzalo — Esperando parte",
+      "presupuesto": "E262380",
+      "ult_comentario": "2026-12-01 Gonzalo",
       "transitions": [
         [
           "2026-11-20T14:32:33.750+0100",
@@ -256950,17 +257171,22 @@
           "2026-11-25T11:22:19.121+0100",
           "Enviado a técnico externo",
           "Finalizado técnico externo"
+        ],
+        [
+          "2026-12-01T13:37:59.284+0100",
+          "Finalizado técnico externo",
+          "Finalizada"
         ]
       ],
-      "fetched_at": "2026-11-26T01:53:48.822640+00:00",
-      "presupuesto_status_raw": -1,
-      "presupuesto_estado": "Cancelado",
-      "factura": "",
-      "factura_importe": null,
-      "factura_cobrado": null,
-      "factura_pendiente": null,
-      "factura_estado": "",
-      "factura_fecha_venc": null
+      "fetched_at": "2026-12-01T22:40:07.312450+00:00",
+      "presupuesto_status_raw": 1,
+      "presupuesto_estado": "Aceptado",
+      "factura": "SInv26-202602430",
+      "factura_importe": 242.0,
+      "factura_cobrado": 0.0,
+      "factura_pendiente": 242.0,
+      "factura_estado": "Vencido",
+      "factura_fecha_venc": 1796079600
     },
     "LEAS-8615": {
       "key": "LEAS-8615",
@@ -256989,7 +257215,7 @@
       "gestion": "Online",
       "mantenimiento": "No",
       "presupuesto": "",
-      "ult_comentario": "2026-11-20 Borja Canteli Trabanco — El caso queda abierto hasta el departamento de calidad nos diga que hacer con este equipo si es que hay que hacer algo.",
+      "ult_comentario": "2026-12-01 Alejandro Vicente — Gonzalo (vía panel, 09:41): A la espera de calidad",
       "transitions": [
         [
           "2026-11-20T12:54:43.633+0100",
@@ -257002,7 +257228,7 @@
           "Pendiente agendar llamada"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:43.124566+00:00"
+      "fetched_at": "2026-12-01T22:40:08.044344+00:00"
     },
     "LEAS-8613": {
       "key": "LEAS-8613",
@@ -257010,7 +257236,7 @@
       "cliente": "Maree Clinics",
       "loc": "C. Valentín Juara Bellot, 4, Loc 63, 28806 Alcalá de Henares, Madrid",
       "created": "2026-11-20T12:34:38.760+0100",
-      "current_status": "Finalizado técnico externo",
+      "current_status": "Finalizada",
       "tipo": "Casquillo nuevo",
       "bloq": "No",
       "susti": "No",
@@ -257019,19 +257245,21 @@
       "hp": "",
       "garantia": "No",
       "descripcion": "casquillo nuevo roto",
-      "disparos": "",
+      "disparos": 4582719.0,
       "tec_taller": "",
       "asignado": "",
-      "importe": "",
+      "importe": 306.13,
       "tec_externo": "Innet",
-      "motivo": [],
+      "motivo": [
+        "Umbilical"
+      ],
       "cambios": [],
       "gmap_url": "https://maps.app.goo.gl/6uQyFN7hBTH1oEze6",
       "forma_resolucion": "Técnico externo",
       "gestion": "Externa",
       "mantenimiento": "Sí",
-      "presupuesto": "",
-      "ult_comentario": "2026-11-27 Isaac Sanchez — realizada a falta de parte tecnico",
+      "presupuesto": "E262384",
+      "ult_comentario": "2026-12-01 Gonzalo",
       "transitions": [
         [
           "2026-11-20T12:35:44.502+0100",
@@ -257057,9 +257285,22 @@
           "2026-11-27T10:37:04.975+0100",
           "Enviado a técnico externo",
           "Finalizado técnico externo"
+        ],
+        [
+          "2026-12-01T19:16:44.690+0100",
+          "Finalizado técnico externo",
+          "Finalizada"
         ]
       ],
-      "fetched_at": "2026-11-28T01:33:56.150371+00:00"
+      "fetched_at": "2026-12-01T22:40:08.433036+00:00",
+      "presupuesto_status_raw": -1,
+      "presupuesto_estado": "Cancelado",
+      "factura": "",
+      "factura_importe": null,
+      "factura_cobrado": null,
+      "factura_pendiente": null,
+      "factura_estado": "",
+      "factura_fecha_venc": null
     },
     "LEAS-8609": {
       "key": "LEAS-8609",
@@ -257258,7 +257499,7 @@
       "cliente": "SinVello! Albacete",
       "loc": "C/ Miguel López de Legazpi 1, esq. Avda. Menéndez Pidal, Albacete",
       "created": "2026-11-20T09:25:59.013+0100",
-      "current_status": "En reparación",
+      "current_status": "Inspección de salida",
       "tipo": "Puntera - Zafiro",
       "bloq": "Sí",
       "susti": "Sí",
@@ -257269,7 +257510,7 @@
       "descripcion": "Tiene en los filos de la puntera, lo que rodea la optica, algo negro que parece quemado.",
       "disparos": 4530736.0,
       "tec_taller": "Francisco Fernández Porrúa",
-      "asignado": "Francisco Fernández Porrúa",
+      "asignado": "",
       "importe": 961.95,
       "tec_externo": "",
       "motivo": [],
@@ -257283,7 +257524,7 @@
       "gestion": "Interna",
       "mantenimiento": "Sí",
       "presupuesto": "E262361",
-      "ult_comentario": "2026-11-26 Alejandro Vicente — Isaac (vía panel, 17:24): gestiono",
+      "ult_comentario": "2026-12-01 Alejandro Vicente — Isaac (vía panel, 11:42): en reparacion",
       "transitions": [
         [
           "2026-11-20T14:23:54.983+0100",
@@ -257394,9 +257635,14 @@
           "2026-11-30T11:25:19.176+0100",
           "Esperando inicio reparación",
           "En reparación"
+        ],
+        [
+          "2026-12-01T09:58:41.350+0100",
+          "En reparación",
+          "Inspección de salida"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:08.957525+00:00",
+      "fetched_at": "2026-12-01T22:40:08.785586+00:00",
       "presupuesto_status_raw": 1,
       "presupuesto_estado": "Aceptado",
       "factura": "SInv26-202602404",
@@ -257488,7 +257734,7 @@
           "Gestionado transporte"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:43.473717+00:00"
+      "fetched_at": "2026-12-01T22:40:43.163263+00:00"
     },
     "LEAS-8632": {
       "key": "LEAS-8632",
@@ -257555,7 +257801,7 @@
           "Presupuesto preparado pendiente de enviar"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:43.821357+00:00"
+      "fetched_at": "2026-12-01T22:40:43.534737+00:00"
     },
     "LEAS-8629": {
       "key": "LEAS-8629",
@@ -257626,7 +257872,7 @@
           "Presupuesto preparado pendiente de enviar"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:08.341885+00:00"
+      "fetched_at": "2026-12-01T22:40:06.950723+00:00"
     },
     "LEAS-8625": {
       "key": "LEAS-8625",
@@ -257673,7 +257919,7 @@
           "Gestionado transporte"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:44.084751+00:00"
+      "fetched_at": "2026-12-01T22:40:43.888956+00:00"
     },
     "LEAS-8621": {
       "key": "LEAS-8621",
@@ -257730,7 +257976,7 @@
           "En cola taller"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:44.463140+00:00"
+      "fetched_at": "2026-12-01T22:40:44.282721+00:00"
     },
     "LEAS-8620": {
       "key": "LEAS-8620",
@@ -257844,7 +258090,7 @@
           "Pendiente recogida"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:44.828245+00:00"
+      "fetched_at": "2026-12-01T22:40:44.682787+00:00"
     },
     "LEAS-8636": {
       "key": "LEAS-8636",
@@ -257924,7 +258170,7 @@
       "cliente": "Dermasana Alcalá",
       "loc": "C. Alcalá, 180, Salamanca, 28028 Madrid",
       "created": "2026-11-21T10:31:08.590+0100",
-      "current_status": "Recepcionado SAT",
+      "current_status": "Pendiente recogida",
       "tipo": "Otros",
       "bloq": "Sí",
       "susti": "Sí",
@@ -257945,15 +258191,30 @@
       "gestion": "Interna",
       "mantenimiento": "Sí",
       "presupuesto": "",
-      "ult_comentario": "2026-11-30 Isaac Sanchez — vuelve a pasar lo mismo que la ultima vez. La sustitución se queda alli. Pregunto para recoger.",
+      "ult_comentario": "2026-12-01 Gonzalo — Se recoge",
       "transitions": [
         [
           "2026-11-30T19:39:20.609+0100",
           "Abierto",
           "Recepcionado SAT"
+        ],
+        [
+          "2026-12-01T11:30:12.770+0100",
+          "Recepcionado SAT",
+          "Abierto"
+        ],
+        [
+          "2026-12-01T11:30:33.371+0100",
+          "Abierto",
+          "Recepcionado SAT"
+        ],
+        [
+          "2026-12-01T11:30:35.645+0100",
+          "Recepcionado SAT",
+          "Pendiente recogida"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:45.343853+00:00"
+      "fetched_at": "2026-12-01T22:40:06.578623+00:00"
     },
     "LEAS-8663": {
       "key": "LEAS-8663",
@@ -257961,7 +258222,7 @@
       "cliente": "Clínica Imebelle Sabadell",
       "loc": "Carrer del Mestre Rius, 15, 08202 Sabadell, Barcelona (cruce con Carrer de Sant Joan).",
       "created": "2026-11-23T15:05:46.587+0100",
-      "current_status": "Esperando respuesta cliente a presupuesto",
+      "current_status": "Cancelado",
       "tipo": "Otros",
       "bloq": "Sí",
       "susti": "No",
@@ -257998,11 +258259,16 @@
           "2026-11-24T12:20:07.097+0100",
           "Pendiente definir servicio externo",
           "Esperando respuesta cliente a presupuesto"
+        ],
+        [
+          "2026-12-01T11:11:37.793+0100",
+          "Esperando respuesta cliente a presupuesto",
+          "Cancelado"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:45.722744+00:00",
-      "presupuesto_status_raw": 0,
-      "presupuesto_estado": "Pendiente",
+      "fetched_at": "2026-12-01T22:40:02.429575+00:00",
+      "presupuesto_status_raw": -1,
+      "presupuesto_estado": "Cancelado",
       "factura": "",
       "factura_importe": null,
       "factura_cobrado": null,
@@ -258053,7 +258319,7 @@
       "cliente": "SinVello Madrid Rosas",
       "loc": "C. de Suecia, 8, San Blas-Canillejas, 28022 Madrid",
       "created": "2026-11-23T13:52:14.529+0100",
-      "current_status": "Finalizado técnico externo",
+      "current_status": "Finalizada",
       "tipo": "Buzzer",
       "bloq": "No",
       "susti": "No",
@@ -258062,18 +258328,20 @@
       "hp": "H03389",
       "garantia": "Sí",
       "descripcion": "Me comentan que en mas de una ocasion el buzzer ha dejado de emitir sonido.\nA veces tan solo se atenua, pero de vez en cuando se va por completo el sonido. No tengo video. No les da tiempo a grabarlo.",
-      "disparos": "",
+      "disparos": 189857.0,
       "tec_taller": "",
       "asignado": "",
-      "importe": "",
+      "importe": 0.0,
       "tec_externo": "Innet",
-      "motivo": [],
+      "motivo": [
+        "Buzzer"
+      ],
       "cambios": [],
       "gmap_url": "https://maps.app.goo.gl/95nUVh49avUa2x958",
       "forma_resolucion": "Técnico externo",
       "gestion": "Externa",
       "mantenimiento": "No",
-      "presupuesto": "",
+      "presupuesto": "E262378",
       "ult_comentario": "",
       "transitions": [
         [
@@ -258100,9 +258368,22 @@
           "2026-11-25T11:40:02.933+0100",
           "Enviado a técnico externo",
           "Finalizado técnico externo"
+        ],
+        [
+          "2026-12-01T12:49:22.821+0100",
+          "Finalizado técnico externo",
+          "Finalizada"
         ]
       ],
-      "fetched_at": "2026-11-26T01:53:44.985344+00:00"
+      "fetched_at": "2026-12-01T22:40:02.740528+00:00",
+      "presupuesto_status_raw": -1,
+      "presupuesto_estado": "Cancelado",
+      "factura": "",
+      "factura_importe": null,
+      "factura_cobrado": null,
+      "factura_pendiente": null,
+      "factura_estado": "",
+      "factura_fecha_venc": null
     },
     "LEAS-8659": {
       "key": "LEAS-8659",
@@ -258154,7 +258435,7 @@
           "Inspección de salida"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:46.195327+00:00",
+      "fetched_at": "2026-12-01T22:40:45.112009+00:00",
       "presupuesto_status_raw": -1,
       "presupuesto_estado": "Cancelado",
       "factura": "",
@@ -258170,7 +258451,7 @@
       "cliente": "SinVello Torrejon de Ardoz",
       "loc": "C. Mármol, 13, Local Bajo, 28850 Torrejón de Ardoz, Madrid",
       "created": "2026-11-23T13:24:09.416+0100",
-      "current_status": "Finalizado técnico externo",
+      "current_status": "Finalizada",
       "tipo": "Buzzer",
       "bloq": "No",
       "susti": "No",
@@ -258179,19 +258460,21 @@
       "hp": "40498",
       "garantia": "Sí",
       "descripcion": "Ha dejado de emitir sonido el manípulo de sustitucion.",
-      "disparos": "",
+      "disparos": 4449167.0,
       "tec_taller": "",
       "asignado": "",
-      "importe": "",
+      "importe": 10.89,
       "tec_externo": "Innet",
-      "motivo": [],
+      "motivo": [
+        "Buzzer"
+      ],
       "cambios": [],
       "gmap_url": "https://maps.app.goo.gl/FN7CmpgoBRJqpNg78",
       "forma_resolucion": "Técnico externo",
       "gestion": "Externa",
       "mantenimiento": "No",
-      "presupuesto": "",
-      "ult_comentario": "2026-11-23 Isaac Sanchez — es nuestra consola. Aviso a tecnico",
+      "presupuesto": "E262376",
+      "ult_comentario": "2026-12-01 Gonzalo",
       "transitions": [
         [
           "2026-11-23T16:02:08.547+0100",
@@ -258242,9 +258525,22 @@
           "2026-11-25T11:39:13.075+0100",
           "Enviado a técnico externo",
           "Finalizado técnico externo"
+        ],
+        [
+          "2026-12-01T12:27:39.158+0100",
+          "Finalizado técnico externo",
+          "Finalizada"
         ]
       ],
-      "fetched_at": "2026-11-26T01:53:45.517927+00:00"
+      "fetched_at": "2026-12-01T22:40:03.134629+00:00",
+      "presupuesto_status_raw": -1,
+      "presupuesto_estado": "Cancelado",
+      "factura": "",
+      "factura_importe": null,
+      "factura_cobrado": null,
+      "factura_pendiente": null,
+      "factura_estado": "",
+      "factura_fecha_venc": null
     },
     "LEAS-8657": {
       "key": "LEAS-8657",
@@ -258273,7 +258569,7 @@
       "gestion": "Interna",
       "mantenimiento": "No",
       "presupuesto": "",
-      "ult_comentario": "2026-11-27 Alejandro Vicente — Gonzalo (vía panel, 16:43): Se reclama la recogida",
+      "ult_comentario": "2026-12-01 Alejandro Vicente — Isaac (vía panel, 11:27): reclamo a dhl",
       "transitions": [
         [
           "2026-11-24T10:17:11.161+0100",
@@ -258301,7 +258597,7 @@
           "Gestionado transporte"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:46.498533+00:00"
+      "fetched_at": "2026-12-01T22:40:03.480031+00:00"
     },
     "LEAS-8655": {
       "key": "LEAS-8655",
@@ -258453,7 +258749,7 @@
           "Pendiente asignar técnico"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:47.101841+00:00"
+      "fetched_at": "2026-12-01T22:40:45.550423+00:00"
     },
     "LEAS-8649": {
       "key": "LEAS-8649",
@@ -258505,7 +258801,7 @@
           "Pendiente asignar técnico"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:47.460614+00:00"
+      "fetched_at": "2026-12-01T22:40:45.914451+00:00"
     },
     "LEAS-8648": {
       "key": "LEAS-8648",
@@ -258513,7 +258809,7 @@
       "cliente": "SinVello! Rivas Vaciamadrid",
       "loc": "Calle Lago Garda, 1, LOCAL 10, 28521 Rivas-Vaciamadrid, Madrid, Rivas Vaciamadrid",
       "created": "2026-11-23T11:45:19.941+0100",
-      "current_status": "Finalizado técnico externo",
+      "current_status": "Finalizada",
       "tipo": "Umbilical",
       "bloq": "No",
       "susti": "No",
@@ -258522,19 +258818,21 @@
       "hp": "H00761",
       "garantia": "Sí",
       "descripcion": "Umbilical suelto.\nSe arregló en julio.",
-      "disparos": "",
+      "disparos": 5085464.0,
       "tec_taller": "",
       "asignado": "",
-      "importe": "",
+      "importe": 0.0,
       "tec_externo": "Innet",
-      "motivo": [],
+      "motivo": [
+        "Reparación de umbilical"
+      ],
       "cambios": [],
       "gmap_url": "https://www.google.com/maps/search/?api=1&query=SinVello!%20Rivas%20Vaciamadrid%2C%20Calle%20Lago%20Garda%2C%201%2C%20LOCAL%2010%2C%2028521%20Rivas-Vaciamadrid%2C%20Madrid%2C%20Rivas%20Vaciamadrid",
       "forma_resolucion": "Técnico externo",
       "gestion": "Externa",
       "mantenimiento": "Sí",
-      "presupuesto": "",
-      "ult_comentario": "2026-11-23 Alejandro Vicente — Isaac (vía panel, 17:18): se envia a tecnico y esta en garantía",
+      "presupuesto": "E262379",
+      "ult_comentario": "2026-12-01 Gonzalo",
       "transitions": [
         [
           "2026-11-23T12:43:49.516+0100",
@@ -258575,9 +258873,22 @@
           "2026-11-25T11:38:40.608+0100",
           "Enviado a técnico externo",
           "Finalizado técnico externo"
+        ],
+        [
+          "2026-12-01T13:05:25.408+0100",
+          "Finalizado técnico externo",
+          "Finalizada"
         ]
       ],
-      "fetched_at": "2026-11-26T01:53:46.811091+00:00"
+      "fetched_at": "2026-12-01T22:40:04.276850+00:00",
+      "presupuesto_status_raw": -1,
+      "presupuesto_estado": "Cancelado",
+      "factura": "",
+      "factura_importe": null,
+      "factura_cobrado": null,
+      "factura_pendiente": null,
+      "factura_estado": "",
+      "factura_fecha_venc": null
     },
     "LEAS-8645": {
       "key": "LEAS-8645",
@@ -258606,7 +258917,7 @@
       "gestion": "Externa",
       "mantenimiento": "Sí",
       "presupuesto": "",
-      "ult_comentario": "2026-11-27 Alejandro Vicente — Gonzalo (vía panel, 15:56): Solucionado",
+      "ult_comentario": "2026-12-01 Gonzalo",
       "transitions": [
         [
           "2026-11-23T11:01:19.950+0100",
@@ -258634,7 +258945,7 @@
           "Finalizado técnico externo"
         ]
       ],
-      "fetched_at": "2026-11-28T01:33:52.131321+00:00"
+      "fetched_at": "2026-12-01T22:40:05.047248+00:00"
     },
     "LEAS-8644": {
       "key": "LEAS-8644",
@@ -258686,7 +258997,7 @@
           "Enviado a técnico externo"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:47.823831+00:00"
+      "fetched_at": "2026-12-01T22:40:46.314697+00:00"
     },
     "LEAS-8643": {
       "key": "LEAS-8643",
@@ -258694,7 +259005,7 @@
       "cliente": "Elha Rocafort",
       "loc": "Carrer de Rocafort, 106, Eixample, 08015 Barcelona",
       "created": "2026-11-23T10:07:07.126+0100",
-      "current_status": "En cola taller",
+      "current_status": "En preparación presupuesto",
       "tipo": "Puntera - Zafiro",
       "bloq": "Sí",
       "susti": "No",
@@ -258703,7 +259014,7 @@
       "hp": "40669",
       "garantia": "No",
       "descripcion": "El cristal tiene una mancha negra",
-      "disparos": "",
+      "disparos": 5419094.0,
       "tec_taller": "",
       "asignado": "Iván Lozano Fernández",
       "importe": "",
@@ -258715,7 +259026,7 @@
       "gestion": "Interna",
       "mantenimiento": "No",
       "presupuesto": "",
-      "ult_comentario": "2026-11-27 Alejandro Vicente — Cristina (vía panel, 11:53): esto no aplica: En cuanto se liberen los técnicos se irá asignando, hay mucho trabajo en taller",
+      "ult_comentario": "2026-12-01 Iván Lozano Fernández",
       "transitions": [
         [
           "2026-11-23T15:12:04.080+0100",
@@ -258741,9 +259052,14 @@
           "2026-11-30T10:53:40.412+0100",
           "Pendiente asignar técnico",
           "En cola taller"
+        ],
+        [
+          "2026-12-01T09:54:05.890+0100",
+          "En cola taller",
+          "En preparación presupuesto"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:48.143133+00:00"
+      "fetched_at": "2026-12-01T22:40:05.812217+00:00"
     },
     "LEAS-8642": {
       "key": "LEAS-8642",
@@ -259020,7 +259336,7 @@
           "Pendiente asignar técnico"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:48.495621+00:00"
+      "fetched_at": "2026-12-01T22:40:46.686625+00:00"
     },
     "LEAS-8678": {
       "key": "LEAS-8678",
@@ -259091,7 +259407,7 @@
       "cliente": "Elha Castellón",
       "loc": "Av. del Mar, 1, 12003 Castelló de la Plana, Castelló",
       "created": "2026-11-23T17:32:34.912+0100",
-      "current_status": "Finalizado técnico externo",
+      "current_status": "Finalizada",
       "tipo": "Otros",
       "bloq": "No",
       "susti": "No",
@@ -259100,18 +259416,20 @@
       "hp": "-",
       "garantia": "No",
       "descripcion": "Tienen problemas con los pedales, se han probado varios y todos se desinflan.",
-      "disparos": "",
+      "disparos": 0.0,
       "tec_taller": "",
       "asignado": "",
-      "importe": "",
+      "importe": 316.11,
       "tec_externo": "Konexa",
-      "motivo": [],
+      "motivo": [
+        "Otros"
+      ],
       "cambios": [],
       "gmap_url": "https://maps.app.goo.gl/iU8fo8LiPZzUNujaA",
       "forma_resolucion": "Técnico externo",
       "gestion": "Externa",
       "mantenimiento": "No",
-      "presupuesto": "",
+      "presupuesto": "E262375",
       "ult_comentario": "2026-11-26 Alejandro Vicente — Borja (vía panel, 13:30): volvio y reparo",
       "transitions": [
         [
@@ -259138,9 +259456,22 @@
           "2026-11-30T11:43:42.008+0100",
           "Enviado a técnico externo",
           "Finalizado técnico externo"
+        ],
+        [
+          "2026-12-01T12:18:10.889+0100",
+          "Finalizado técnico externo",
+          "Finalizada"
         ]
       ],
-      "fetched_at": "2026-12-01T04:15:24.890887+00:00"
+      "fetched_at": "2026-12-01T22:40:01.297814+00:00",
+      "presupuesto_status_raw": 1,
+      "presupuesto_estado": "Aceptado",
+      "factura": "",
+      "factura_importe": null,
+      "factura_cobrado": null,
+      "factura_pendiente": null,
+      "factura_estado": "",
+      "factura_fecha_venc": null
     },
     "LEAS-8675": {
       "key": "LEAS-8675",
@@ -259192,7 +259523,7 @@
           "Enviado a técnico externo"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:48.820623+00:00"
+      "fetched_at": "2026-12-01T22:40:01.644985+00:00"
     },
     "LEAS-8671": {
       "key": "LEAS-8671",
@@ -259249,7 +259580,7 @@
           "En cola taller"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:49.187432+00:00"
+      "fetched_at": "2026-12-01T22:40:47.081849+00:00"
     },
     "LEAS-8668": {
       "key": "LEAS-8668",
@@ -259296,7 +259627,7 @@
           "Gestionado transporte"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:49.512445+00:00"
+      "fetched_at": "2026-12-01T22:40:47.445737+00:00"
     },
     "LEAS-8667": {
       "key": "LEAS-8667",
@@ -259368,7 +259699,7 @@
       "cliente": "SinVello San Pedro de Alcantara",
       "loc": "C. Ilusión, 19, 29670 San Pedro Alcántara, Málaga",
       "created": "2026-11-23T15:44:00.495+0100",
-      "current_status": "Finalizado técnico externo",
+      "current_status": "Finalizada",
       "tipo": "Umbilical",
       "bloq": "No",
       "susti": "No",
@@ -259377,19 +259708,21 @@
       "hp": "03278",
       "garantia": "Sí",
       "descripcion": "El tornillo del umbilical se les afloja constantemente, ellos lo aprietan, pero se les vuelve a aflojar",
-      "disparos": "",
+      "disparos": 854373.0,
       "tec_taller": "",
       "asignado": "",
-      "importe": "",
+      "importe": 306.13,
       "tec_externo": "Carlos Mendez",
-      "motivo": [],
+      "motivo": [
+        "Umbilical"
+      ],
       "cambios": [],
       "gmap_url": "https://maps.app.goo.gl/ryEGmNrYZJbzLiGu9",
       "forma_resolucion": "Técnico externo",
       "gestion": "Externa",
       "mantenimiento": "No",
-      "presupuesto": "",
-      "ult_comentario": "2026-11-26 Alejandro Vicente — Isaac (vía panel, 17:56): se habla con tecnico que llame a otro telefono xq el que le pasamos estaba mal, se citara en estos dias",
+      "presupuesto": "E262373",
+      "ult_comentario": "2026-12-01 Gonzalo",
       "transitions": [
         [
           "2026-11-23T16:37:28.432+0100",
@@ -259430,9 +259763,22 @@
           "2026-12-01T09:36:06.386+0100",
           "Enviado a técnico externo",
           "Finalizado técnico externo"
+        ],
+        [
+          "2026-12-01T09:50:14.593+0100",
+          "Finalizado técnico externo",
+          "Finalizada"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:07.700400+00:00"
+      "fetched_at": "2026-12-01T22:40:02.034235+00:00",
+      "presupuesto_status_raw": -1,
+      "presupuesto_estado": "Cancelado",
+      "factura": "",
+      "factura_importe": null,
+      "factura_cobrado": null,
+      "factura_pendiente": null,
+      "factura_estado": "",
+      "factura_fecha_venc": null
     },
     "LEAS-8704": {
       "key": "LEAS-8704",
@@ -259750,7 +260096,7 @@
           "Enviado a técnico externo"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:50.143847+00:00"
+      "fetched_at": "2026-12-01T22:40:47.822465+00:00"
     },
     "LEAS-8684": {
       "key": "LEAS-8684",
@@ -259824,14 +260170,14 @@
       "cliente": "Elha Av. Roma",
       "loc": "Av. de Roma, 5, 43005 Tarragona",
       "created": "2026-11-24T20:21:54.850+0100",
-      "current_status": "Abierto",
+      "current_status": "Pendiente agendar llamada",
       "tipo": "Umbilical",
       "bloq": "No",
-      "susti": "",
+      "susti": "No",
       "fventa": "",
       "consola": "-",
       "hp": "40735",
-      "garantia": "",
+      "garantia": "Sí",
       "descripcion": "Se le ha salido el tornillo del umbilical",
       "disparos": "",
       "tec_taller": "",
@@ -259841,13 +260187,24 @@
       "motivo": [],
       "cambios": [],
       "gmap_url": "https://maps.app.goo.gl/USLt4B6JcdmDSNgC8",
-      "forma_resolucion": "",
-      "gestion": "Inicio",
-      "mantenimiento": "",
+      "forma_resolucion": "Gestión online",
+      "gestion": "Online",
+      "mantenimiento": "No",
       "presupuesto": "",
       "ult_comentario": "",
-      "transitions": [],
-      "fetched_at": "2026-12-01T08:39:50.464867+00:00"
+      "transitions": [
+        [
+          "2026-12-01T13:56:14.616+0100",
+          "Abierto",
+          "Recepcionado SAT"
+        ],
+        [
+          "2026-12-01T13:56:17.242+0100",
+          "Recepcionado SAT",
+          "Pendiente agendar llamada"
+        ]
+      ],
+      "fetched_at": "2026-12-01T22:40:00.910403+00:00"
     },
     "LEAS-8705": {
       "key": "LEAS-8705",
@@ -259919,7 +260276,7 @@
       "cliente": "Daniel Jaramillo",
       "loc": "C. José María de la Puente, 6, 09006 Burgos",
       "created": "2026-11-25T14:26:00.560+0100",
-      "current_status": "En cola taller",
+      "current_status": "Presupuesto preparado pendiente de enviar",
       "tipo": "Stop",
       "bloq": "Sí",
       "susti": "No",
@@ -259928,7 +260285,7 @@
       "hp": "30654",
       "garantia": "No",
       "descripcion": "Stop 3 voltaje",
-      "disparos": "",
+      "disparos": 4038363.0,
       "tec_taller": "",
       "asignado": "Iván Lozano Fernández",
       "importe": "",
@@ -259966,9 +260323,19 @@
           "2026-11-30T09:12:07.527+0100",
           "Pendiente asignar técnico",
           "En cola taller"
+        ],
+        [
+          "2026-12-01T13:37:19.209+0100",
+          "En cola taller",
+          "En preparación presupuesto"
+        ],
+        [
+          "2026-12-01T14:28:13.166+0100",
+          "En preparación presupuesto",
+          "Presupuesto preparado pendiente de enviar"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:50.856819+00:00"
+      "fetched_at": "2026-12-01T22:39:58.753521+00:00"
     },
     "LEAS-8719": {
       "key": "LEAS-8719",
@@ -260062,7 +260429,7 @@
       "gestion": "Externa",
       "mantenimiento": "Sí",
       "presupuesto": "",
-      "ult_comentario": "2026-11-30 Alejandro Vicente — Gonzalo (vía panel, 17:25): Solucionado",
+      "ult_comentario": "2026-12-01 Gonzalo",
       "transitions": [
         [
           "2026-11-25T12:35:18.622+0100",
@@ -260090,7 +260457,7 @@
           "Finalizado técnico externo"
         ]
       ],
-      "fetched_at": "2026-12-01T04:15:23.055335+00:00"
+      "fetched_at": "2026-12-01T22:39:59.089972+00:00"
     },
     "LEAS-8715": {
       "key": "LEAS-8715",
@@ -260098,7 +260465,7 @@
       "cliente": "Leaseir Sat Sustmhr026",
       "loc": "C. Guillermo Marconi, 266, Periurbano - Rural, 33211 Gijón, Asturias",
       "created": "2026-11-25T11:29:13.997+0100",
-      "current_status": "En preparación presupuesto",
+      "current_status": "Presupuesto preparado pendiente de enviar",
       "tipo": "Stop",
       "bloq": "Sí",
       "susti": "No",
@@ -260150,9 +260517,14 @@
           "2026-11-27T14:50:51.672+0100",
           "En cola taller",
           "En preparación presupuesto"
+        ],
+        [
+          "2026-12-01T10:39:07.962+0100",
+          "En preparación presupuesto",
+          "Presupuesto preparado pendiente de enviar"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:51.155051+00:00"
+      "fetched_at": "2026-12-01T22:39:59.447475+00:00"
     },
     "LEAS-8713": {
       "key": "LEAS-8713",
@@ -260160,7 +260532,7 @@
       "cliente": "Luux Estética Avanzada",
       "loc": "Paseo San Sebastián 14, Becerril de la Sierra, Madrid",
       "created": "2026-11-25T11:02:04.372+0100",
-      "current_status": "Enviado a técnico externo",
+      "current_status": "Finalizado técnico externo",
       "tipo": "Otros",
       "bloq": "No",
       "susti": "No",
@@ -260181,7 +260553,7 @@
       "gestion": "Externa",
       "mantenimiento": "Sí",
       "presupuesto": "",
-      "ult_comentario": "",
+      "ult_comentario": "2026-12-01 Alejandro Vicente — Gonzalo (vía panel, 09:40): Finalizada, esperando parte",
       "transitions": [
         [
           "2026-11-25T11:22:04.560+0100",
@@ -260202,9 +260574,14 @@
           "2026-11-25T11:22:41.171+0100",
           "Esperando respuesta cliente a presupuesto",
           "Enviado a técnico externo"
+        ],
+        [
+          "2026-12-01T09:40:46.297+0100",
+          "Enviado a técnico externo",
+          "Finalizado técnico externo"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:51.461572+00:00"
+      "fetched_at": "2026-12-01T22:39:59.818006+00:00"
     },
     "LEAS-8712": {
       "key": "LEAS-8712",
@@ -260276,7 +260653,7 @@
       "cliente": "Daniel Jaramillo",
       "loc": "C. José María de la Puente, 6, 09006 Burgos",
       "created": "2026-11-25T09:18:21.893+0100",
-      "current_status": "En preparación presupuesto",
+      "current_status": "Presupuesto preparado pendiente de enviar",
       "tipo": "Stop",
       "bloq": "Sí",
       "susti": "No",
@@ -260291,13 +260668,17 @@
       "importe": "",
       "tec_externo": "",
       "motivo": [],
-      "cambios": [],
+      "cambios": [
+        "Limpieza interior y exterior",
+        "Llenado de depósito",
+        "Mejora de masas"
+      ],
       "gmap_url": "https://maps.app.goo.gl/EtXJdNXN9ALmeJ6x7",
       "forma_resolucion": "Reparación en taller",
       "gestion": "Interna",
       "mantenimiento": "No",
       "presupuesto": "",
-      "ult_comentario": "2026-11-25 Alejandro Vicente — Gonzalo (vía panel, 09:59): Hay que meterlo",
+      "ult_comentario": "2026-12-01 Alejandro Vicente — Gonzalo (vía panel, 09:41): En preparación de presupuesto",
       "transitions": [
         [
           "2026-11-25T09:19:00.404+0100",
@@ -260328,9 +260709,24 @@
           "2026-11-30T12:34:01.765+0100",
           "En cola taller",
           "En preparación presupuesto"
+        ],
+        [
+          "2026-12-01T10:58:50.437+0100",
+          "En preparación presupuesto",
+          "Presupuesto preparado pendiente de enviar"
+        ],
+        [
+          "2026-12-01T11:02:17.547+0100",
+          "Presupuesto preparado pendiente de enviar",
+          "En preparación presupuesto"
+        ],
+        [
+          "2026-12-01T11:02:46.822+0100",
+          "En preparación presupuesto",
+          "Presupuesto preparado pendiente de enviar"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:51.819411+00:00"
+      "fetched_at": "2026-12-01T22:40:00.565489+00:00"
     },
     "LEAS-8734": {
       "key": "LEAS-8734",
@@ -260359,7 +260755,7 @@
       "gestion": "Externa",
       "mantenimiento": "No",
       "presupuesto": "",
-      "ult_comentario": "",
+      "ult_comentario": "2026-12-01 Alejandro Vicente — Isaac (vía panel, 11:36): va hoy el tecnico",
       "transitions": [
         [
           "2026-11-25T19:56:58.954+0100",
@@ -260382,7 +260778,7 @@
           "Enviado a técnico externo"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:52.109417+00:00"
+      "fetched_at": "2026-12-01T22:39:57.250720+00:00"
     },
     "LEAS-8732": {
       "key": "LEAS-8732",
@@ -260411,7 +260807,7 @@
       "gestion": "Externa",
       "mantenimiento": "No",
       "presupuesto": "",
-      "ult_comentario": "",
+      "ult_comentario": "2026-12-01 Alejandro Vicente — Gonzalo (vía panel, 11:47): Tienen que ir",
       "transitions": [
         [
           "2026-11-25T19:08:25.063+0100",
@@ -260434,7 +260830,7 @@
           "Enviado a técnico externo"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:52.717839+00:00"
+      "fetched_at": "2026-12-01T22:39:57.971160+00:00"
     },
     "LEAS-8730": {
       "key": "LEAS-8730",
@@ -260612,7 +261008,7 @@
           "Gestionado transporte"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:53.039133+00:00"
+      "fetched_at": "2026-12-01T22:40:48.188029+00:00"
     },
     "LEAS-8725": {
       "key": "LEAS-8725",
@@ -260686,7 +261082,7 @@
       "cliente": "SinVello! Alcalá de Henares",
       "loc": "Calle Flores, 5, Alcalá de Henares",
       "created": "2026-11-25T16:06:08.884+0100",
-      "current_status": "Enviado a técnico externo",
+      "current_status": "Finalizada",
       "tipo": "Otros",
       "bloq": "No",
       "susti": "No",
@@ -260695,19 +261091,21 @@
       "hp": "30460",
       "garantia": "No",
       "descripcion": "Rueda suelta del equipo",
-      "disparos": "",
+      "disparos": 8295877.0,
       "tec_taller": "",
       "asignado": "",
-      "importe": "",
+      "importe": 242.0,
       "tec_externo": "Innet",
-      "motivo": [],
+      "motivo": [
+        "Otros"
+      ],
       "cambios": [],
       "gmap_url": "https://www.google.com/maps/search/?api=1&query=SinVello!%20Alcal%C3%A1%20de%20Henares%2C%20Calle%20Flores%2C%205%2C%20Alcal%C3%A1%20de%20Henares",
       "forma_resolucion": "Técnico externo",
       "gestion": "Externa",
       "mantenimiento": "Sí",
-      "presupuesto": "",
-      "ult_comentario": "",
+      "presupuesto": "E262381",
+      "ult_comentario": "2026-12-01 Gonzalo",
       "transitions": [
         [
           "2026-11-25T17:59:57.011+0100",
@@ -260728,9 +261126,27 @@
           "2026-11-27T12:52:25.388+0100",
           "Esperando respuesta cliente a presupuesto",
           "Enviado a técnico externo"
+        ],
+        [
+          "2026-12-01T12:19:30.800+0100",
+          "Enviado a técnico externo",
+          "Finalizado técnico externo"
+        ],
+        [
+          "2026-12-01T13:54:07.840+0100",
+          "Finalizado técnico externo",
+          "Finalizada"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:53.309549+00:00"
+      "fetched_at": "2026-12-01T22:39:58.314376+00:00",
+      "presupuesto_status_raw": 1,
+      "presupuesto_estado": "Aceptado",
+      "factura": "",
+      "factura_importe": null,
+      "factura_cobrado": null,
+      "factura_pendiente": null,
+      "factura_estado": "",
+      "factura_fecha_venc": null
     },
     "LEAS-8723": {
       "key": "LEAS-8723",
@@ -260782,7 +261198,7 @@
           "Enviado a técnico externo"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:53.944696+00:00"
+      "fetched_at": "2026-12-01T22:40:48.575492+00:00"
     },
     "LEAS-8747": {
       "key": "LEAS-8747",
@@ -260790,7 +261206,7 @@
       "cliente": "Dermasana Serrano",
       "loc": "Pl. de la República del Ecuador, 2, Chamartín, 28016 Madrid",
       "created": "2026-11-26T13:39:40.701+0100",
-      "current_status": "Pendiente definir servicio externo",
+      "current_status": "Finalizado técnico externo",
       "tipo": "Umbilical",
       "bloq": "No",
       "susti": "No",
@@ -260803,7 +261219,7 @@
       "tec_taller": "",
       "asignado": "",
       "importe": "",
-      "tec_externo": "",
+      "tec_externo": "Innet",
       "motivo": [],
       "cambios": [],
       "gmap_url": "https://maps.app.goo.gl/fT7W9f1ko8uqxEFE9",
@@ -260811,7 +261227,7 @@
       "gestion": "Externa",
       "mantenimiento": "No",
       "presupuesto": "",
-      "ult_comentario": "",
+      "ult_comentario": "2026-12-01 Gonzalo",
       "transitions": [
         [
           "2026-11-26T13:43:54.197+0100",
@@ -260822,9 +261238,24 @@
           "2026-11-26T13:43:56.768+0100",
           "Recepcionado SAT",
           "Pendiente definir servicio externo"
+        ],
+        [
+          "2026-12-01T11:43:34.421+0100",
+          "Pendiente definir servicio externo",
+          "Esperando respuesta cliente a presupuesto"
+        ],
+        [
+          "2026-12-01T11:43:58.631+0100",
+          "Esperando respuesta cliente a presupuesto",
+          "Enviado a técnico externo"
+        ],
+        [
+          "2026-12-01T15:56:00.835+0100",
+          "Enviado a técnico externo",
+          "Finalizado técnico externo"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:54.306535+00:00"
+      "fetched_at": "2026-12-01T22:39:55.124322+00:00"
     },
     "LEAS-8745": {
       "key": "LEAS-8745",
@@ -260853,7 +261284,7 @@
       "gestion": "Interna",
       "mantenimiento": "No",
       "presupuesto": "",
-      "ult_comentario": "",
+      "ult_comentario": "2026-12-01 Alejandro Vicente — Gonzalo (vía panel, 12:38): En cola",
       "transitions": [
         [
           "2026-11-26T11:57:16.659+0100",
@@ -260876,7 +261307,7 @@
           "Pendiente asignar técnico"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:54.604031+00:00"
+      "fetched_at": "2026-12-01T22:39:55.499255+00:00"
     },
     "LEAS-8742": {
       "key": "LEAS-8742",
@@ -260905,7 +261336,7 @@
       "gestion": "Externa",
       "mantenimiento": "No",
       "presupuesto": "",
-      "ult_comentario": "",
+      "ult_comentario": "2026-12-01 Alejandro Vicente — Gonzalo (vía panel, 12:42): Se ha enviado parte y avisado a innet",
       "transitions": [
         [
           "2026-11-26T18:46:27.822+0100",
@@ -260928,7 +261359,7 @@
           "Enviado a técnico externo"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:55.193560+00:00"
+      "fetched_at": "2026-12-01T22:39:56.195563+00:00"
     },
     "LEAS-8741": {
       "key": "LEAS-8741",
@@ -261044,7 +261475,7 @@
           "Pendiente recogida"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:55.534488+00:00"
+      "fetched_at": "2026-12-01T22:40:48.921530+00:00"
     },
     "LEAS-8737": {
       "key": "LEAS-8737",
@@ -261073,7 +261504,7 @@
       "gestion": "Externa",
       "mantenimiento": "No",
       "presupuesto": "",
-      "ult_comentario": "",
+      "ult_comentario": "2026-12-01 Alejandro Vicente — Isaac (vía panel, 11:37): segun el tecnico va hoy",
       "transitions": [
         [
           "2026-11-26T09:45:34.574+0100",
@@ -261096,7 +261527,7 @@
           "Enviado a técnico externo"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:55.840180+00:00"
+      "fetched_at": "2026-12-01T22:39:56.913998+00:00"
     },
     "LEAS-8757": {
       "key": "LEAS-8757",
@@ -261125,7 +261556,7 @@
       "gestion": "Interna",
       "mantenimiento": "No",
       "presupuesto": "",
-      "ult_comentario": "2026-11-26 Gonzalo — Se pregunta si se puede recoger",
+      "ult_comentario": "2026-12-01 Alejandro Vicente — Isaac (vía panel, 11:18): se vuelve a preguntar si se puede recoger",
       "transitions": [
         [
           "2026-11-26T19:50:21.938+0100",
@@ -261153,7 +261584,7 @@
           "Pendiente recogida"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:56.174927+00:00"
+      "fetched_at": "2026-12-01T22:39:53.619696+00:00"
     },
     "LEAS-8754": {
       "key": "LEAS-8754",
@@ -261182,7 +261613,7 @@
       "gestion": "Interna",
       "mantenimiento": "No",
       "presupuesto": "E262365",
-      "ult_comentario": "2026-11-26 Isaac Sanchez — se tiene que mirar que es lo que esta en garantía",
+      "ult_comentario": "2026-12-01 Gonzalo — Corregido , es ctt express no DHL CTT Express",
       "transitions": [
         [
           "2026-11-26T17:42:40.363+0100",
@@ -261200,7 +261631,7 @@
           "Gestionado transporte"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:56.515973+00:00",
+      "fetched_at": "2026-12-01T22:39:53.991215+00:00",
       "presupuesto_status_raw": 0,
       "presupuesto_estado": "Pendiente",
       "factura": "",
@@ -261216,7 +261647,7 @@
       "cliente": "Elha Juan de Austria",
       "loc": "C. Don Juan de Austria, 39, Distrito Centro, 29009 Málaga",
       "created": "2026-11-26T16:39:51.174+0100",
-      "current_status": "Enviado a técnico externo",
+      "current_status": "Pendiente recogida",
       "tipo": "Pantalla",
       "bloq": "Sí",
       "susti": "No",
@@ -261233,11 +261664,11 @@
       "motivo": [],
       "cambios": [],
       "gmap_url": "https://maps.app.goo.gl/J9VRBkY3AqSDwjjW9",
-      "forma_resolucion": "Técnico externo",
-      "gestion": "Externa",
+      "forma_resolucion": "Reparación en taller",
+      "gestion": "Interna",
       "mantenimiento": "No",
       "presupuesto": "",
-      "ult_comentario": "",
+      "ult_comentario": "2026-12-01 Isaac Sanchez — fue el tecnico y no pudo solucionar la incidencia, tenemos que traer a taller, se les comenta si tienen caja de madera.",
       "transitions": [
         [
           "2026-11-26T17:12:50.399+0100",
@@ -261268,9 +261699,44 @@
           "2026-11-30T13:33:27.980+0100",
           "Finalizado técnico externo",
           "Enviado a técnico externo"
+        ],
+        [
+          "2026-12-01T09:47:18.952+0100",
+          "Enviado a técnico externo",
+          "Finalizado técnico externo"
+        ],
+        [
+          "2026-12-01T11:21:04.403+0100",
+          "Finalizado técnico externo",
+          "Enviado a técnico externo"
+        ],
+        [
+          "2026-12-01T11:22:17.358+0100",
+          "Enviado a técnico externo",
+          "Esperando respuesta cliente a presupuesto"
+        ],
+        [
+          "2026-12-01T11:22:21.338+0100",
+          "Esperando respuesta cliente a presupuesto",
+          "Pendiente definir servicio externo"
+        ],
+        [
+          "2026-12-01T11:22:27.778+0100",
+          "Pendiente definir servicio externo",
+          "Abierto"
+        ],
+        [
+          "2026-12-01T11:24:17.232+0100",
+          "Abierto",
+          "Recepcionado SAT"
+        ],
+        [
+          "2026-12-01T11:24:19.398+0100",
+          "Recepcionado SAT",
+          "Pendiente recogida"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:57.089153+00:00"
+      "fetched_at": "2026-12-01T22:39:54.357470+00:00"
     },
     "LEAS-8752": {
       "key": "LEAS-8752",
@@ -261362,7 +261828,7 @@
       "gestion": "Interna",
       "mantenimiento": "Sí",
       "presupuesto": "",
-      "ult_comentario": "2026-11-26 Alejandro Vicente — Isaac (vía panel, 17:20): Pichi llevo la sust y ha traido la suya, mañana hacemos la entrada",
+      "ult_comentario": "2026-12-01 Alejandro Vicente — Gonzalo (vía panel, 12:38): En cola",
       "transitions": [
         [
           "2026-11-26T15:28:37.015+0100",
@@ -261385,7 +261851,7 @@
           "Pendiente asignar técnico"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:57.467529+00:00"
+      "fetched_at": "2026-12-01T22:39:54.714657+00:00"
     },
     "LEAS-8780": {
       "key": "LEAS-8780",
@@ -261530,7 +261996,7 @@
       "presupuesto": "",
       "ult_comentario": "",
       "transitions": [],
-      "fetched_at": "2026-12-01T08:39:57.783604+00:00"
+      "fetched_at": "2026-12-01T22:40:49.693421+00:00"
     },
     "LEAS-8775": {
       "key": "LEAS-8775",
@@ -261561,7 +262027,7 @@
       "presupuesto": "",
       "ult_comentario": "",
       "transitions": [],
-      "fetched_at": "2026-12-01T08:39:58.129174+00:00"
+      "fetched_at": "2026-12-01T22:40:50.018208+00:00"
     },
     "LEAS-8774": {
       "key": "LEAS-8774",
@@ -261592,7 +262058,7 @@
       "presupuesto": "",
       "ult_comentario": "",
       "transitions": [],
-      "fetched_at": "2026-12-01T08:39:58.409537+00:00"
+      "fetched_at": "2026-12-01T22:40:50.336479+00:00"
     },
     "LEAS-8773": {
       "key": "LEAS-8773",
@@ -261623,7 +262089,7 @@
       "presupuesto": "",
       "ult_comentario": "",
       "transitions": [],
-      "fetched_at": "2026-12-01T08:39:58.691061+00:00"
+      "fetched_at": "2026-12-01T22:40:50.626584+00:00"
     },
     "LEAS-8772": {
       "key": "LEAS-8772",
@@ -261654,7 +262120,7 @@
       "presupuesto": "",
       "ult_comentario": "",
       "transitions": [],
-      "fetched_at": "2026-12-01T08:39:58.979554+00:00"
+      "fetched_at": "2026-12-01T22:40:50.943889+00:00"
     },
     "LEAS-8771": {
       "key": "LEAS-8771",
@@ -262079,7 +262545,7 @@
       "presupuesto": "",
       "ult_comentario": "",
       "transitions": [],
-      "fetched_at": "2026-12-01T08:39:59.284503+00:00"
+      "fetched_at": "2026-12-01T22:40:51.265920+00:00"
     },
     "LEAS-8787": {
       "key": "LEAS-8787",
@@ -262110,7 +262576,7 @@
       "presupuesto": "",
       "ult_comentario": "",
       "transitions": [],
-      "fetched_at": "2026-12-01T08:39:59.844916+00:00"
+      "fetched_at": "2026-12-01T22:39:52.501877+00:00"
     },
     "LEAS-8784": {
       "key": "LEAS-8784",
@@ -262216,7 +262682,7 @@
           "Pendiente recogida"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:07.042037+00:00"
+      "fetched_at": "2026-12-01T22:39:53.242528+00:00"
     },
     "LEAS-8782": {
       "key": "LEAS-8782",
@@ -262293,7 +262759,7 @@
       "cliente": "Elha Dra Castells",
       "loc": "Carrer de la Dra. Castells, 17, 25001 Lleida",
       "created": "2026-11-27T17:09:30.412+0100",
-      "current_status": "Recepcionado SAT",
+      "current_status": "Finalizado técnico externo",
       "tipo": "Buzzer",
       "bloq": "No",
       "susti": "No",
@@ -262306,7 +262772,7 @@
       "tec_taller": "",
       "asignado": "",
       "importe": "",
-      "tec_externo": "",
+      "tec_externo": "Carlos Mora",
       "motivo": [],
       "cambios": [],
       "gmap_url": "https://maps.app.goo.gl/u9NRgyyFo2FT9prx7",
@@ -262314,7 +262780,7 @@
       "gestion": "Externa",
       "mantenimiento": "No",
       "presupuesto": "",
-      "ult_comentario": "2026-11-30 Alejandro Vicente — Borja (vía panel, 13:58): ira mañana dia 1 de diciembre",
+      "ult_comentario": "2026-12-01 Gonzalo",
       "transitions": [
         [
           "2026-11-27T18:30:05.516+0100",
@@ -262340,9 +262806,39 @@
           "2026-11-30T13:49:49.069+0100",
           "Abierto",
           "Recepcionado SAT"
+        ],
+        [
+          "2026-12-01T11:22:21.144+0100",
+          "Recepcionado SAT",
+          "Abierto"
+        ],
+        [
+          "2026-12-01T11:22:29.320+0100",
+          "Abierto",
+          "Recepcionado SAT"
+        ],
+        [
+          "2026-12-01T11:22:31.444+0100",
+          "Recepcionado SAT",
+          "Pendiente definir servicio externo"
+        ],
+        [
+          "2026-12-01T11:22:41.769+0100",
+          "Pendiente definir servicio externo",
+          "Esperando respuesta cliente a presupuesto"
+        ],
+        [
+          "2026-12-01T11:23:13.145+0100",
+          "Esperando respuesta cliente a presupuesto",
+          "Enviado a técnico externo"
+        ],
+        [
+          "2026-12-01T17:55:39.955+0100",
+          "Enviado a técnico externo",
+          "Finalizado técnico externo"
         ]
       ],
-      "fetched_at": "2026-12-01T08:40:00.233202+00:00"
+      "fetched_at": "2026-12-01T22:39:50.655241+00:00"
     },
     "LEAS-8793": {
       "key": "LEAS-8793",
@@ -262371,7 +262867,7 @@
       "gestion": "Externa",
       "mantenimiento": "No",
       "presupuesto": "",
-      "ult_comentario": "2026-11-27 Isaac Sanchez — se pise presupuesto a sincronis para hacer el nuestro y enviarlo a EP para ver si lo acepta.",
+      "ult_comentario": "2026-12-01 Alejandro Vicente — Gonzalo (vía panel, 11:18): Se les ha enviado esta mañana",
       "transitions": [
         [
           "2026-11-27T16:59:25.844+0100",
@@ -262384,7 +262880,7 @@
           "Pendiente definir servicio externo"
         ]
       ],
-      "fetched_at": "2026-12-01T08:40:00.591127+00:00"
+      "fetched_at": "2026-12-01T22:39:51.103326+00:00"
     },
     "LEAS-8792": {
       "key": "LEAS-8792",
@@ -262392,7 +262888,7 @@
       "cliente": "Centro Unico Campania",
       "loc": "SS87, 87, 81025 Marcianise CE, Italia",
       "created": "2026-11-27T16:15:12.710+0100",
-      "current_status": "Recepcionado SAT",
+      "current_status": "Finalizado técnico externo",
       "tipo": "Stop",
       "bloq": "Sí",
       "susti": "No",
@@ -262405,7 +262901,7 @@
       "tec_taller": "",
       "asignado": "",
       "importe": "",
-      "tec_externo": "",
+      "tec_externo": "Leaseir",
       "motivo": [],
       "cambios": [
         "Limpieza interior y exterior",
@@ -262424,9 +262920,39 @@
           "2026-11-27T18:19:21.776+0100",
           "Abierto",
           "Recepcionado SAT"
+        ],
+        [
+          "2026-12-01T11:14:04.805+0100",
+          "Recepcionado SAT",
+          "Abierto"
+        ],
+        [
+          "2026-12-01T11:14:26.217+0100",
+          "Abierto",
+          "Recepcionado SAT"
+        ],
+        [
+          "2026-12-01T11:14:28.560+0100",
+          "Recepcionado SAT",
+          "Pendiente definir servicio externo"
+        ],
+        [
+          "2026-12-01T11:14:45.645+0100",
+          "Pendiente definir servicio externo",
+          "Esperando respuesta cliente a presupuesto"
+        ],
+        [
+          "2026-12-01T11:15:08.308+0100",
+          "Esperando respuesta cliente a presupuesto",
+          "Enviado a técnico externo"
+        ],
+        [
+          "2026-12-01T11:15:15.786+0100",
+          "Enviado a técnico externo",
+          "Finalizado técnico externo"
         ]
       ],
-      "fetched_at": "2026-12-01T08:40:00.933553+00:00"
+      "fetched_at": "2026-12-01T22:39:51.813354+00:00"
     },
     "LEAS-8791": {
       "key": "LEAS-8791",
@@ -262497,7 +263023,7 @@
       "cliente": "Elha Betanzos",
       "loc": "Av. de Betanzos, 57, Fuencarral-El Pardo, 28029 Madrid",
       "created": "2026-11-27T20:41:39.224+0100",
-      "current_status": "Recepcionado SAT",
+      "current_status": "Pendiente recogida",
       "tipo": "Pantalla",
       "bloq": "Sí",
       "susti": "No",
@@ -262524,9 +263050,34 @@
           "2026-11-30T11:49:04.559+0100",
           "Abierto",
           "Recepcionado SAT"
+        ],
+        [
+          "2026-12-01T11:16:16.650+0100",
+          "Recepcionado SAT",
+          "Abierto"
+        ],
+        [
+          "2026-12-01T11:16:26.440+0100",
+          "Abierto",
+          "Recepcionado SAT"
+        ],
+        [
+          "2026-12-01T11:16:28.359+0100",
+          "Recepcionado SAT",
+          "Pendiente recogida"
+        ],
+        [
+          "2026-12-01T11:16:30.721+0100",
+          "Pendiente recogida",
+          "Gestionado transporte"
+        ],
+        [
+          "2026-12-01T11:17:53.516+0100",
+          "Gestionado transporte",
+          "Pendiente recogida"
         ]
       ],
-      "fetched_at": "2026-12-01T08:40:01.236935+00:00"
+      "fetched_at": "2026-12-01T22:39:50.114466+00:00"
     },
     "LEAS-8804": {
       "key": "LEAS-8804",
@@ -262534,30 +263085,51 @@
       "cliente": "Centro Unico Porta Di Roma",
       "loc": "Via Alberto Lionello, 201, 00139 Roma RM, Italia",
       "created": "2026-11-30T15:10:48.587+0100",
-      "current_status": "Abierto",
+      "current_status": "Enviado a técnico externo",
       "tipo": "Otros",
       "bloq": "Sí",
-      "susti": "",
+      "susti": "No",
       "fventa": "2024-02-05",
       "consola": "C00335",
       "hp": "",
-      "garantia": "",
+      "garantia": "No",
       "descripcion": "tornillo pasado en el caliport",
       "disparos": "",
       "tec_taller": "",
       "asignado": "",
       "importe": "",
-      "tec_externo": "",
+      "tec_externo": "Sincronis",
       "motivo": [],
       "cambios": [],
       "gmap_url": "https://maps.app.goo.gl/daGDkJbh9xTUaejS8",
-      "forma_resolucion": "",
-      "gestion": "Inicio",
-      "mantenimiento": "",
+      "forma_resolucion": "Técnico externo",
+      "gestion": "Externa",
+      "mantenimiento": "No",
       "presupuesto": "",
       "ult_comentario": "",
-      "transitions": [],
-      "fetched_at": "2026-12-01T08:40:01.535779+00:00"
+      "transitions": [
+        [
+          "2026-12-01T13:47:43.498+0100",
+          "Abierto",
+          "Recepcionado SAT"
+        ],
+        [
+          "2026-12-01T13:47:45.974+0100",
+          "Recepcionado SAT",
+          "Pendiente definir servicio externo"
+        ],
+        [
+          "2026-12-01T13:47:53.881+0100",
+          "Pendiente definir servicio externo",
+          "Esperando respuesta cliente a presupuesto"
+        ],
+        [
+          "2026-12-01T13:48:48.669+0100",
+          "Esperando respuesta cliente a presupuesto",
+          "Enviado a técnico externo"
+        ]
+      ],
+      "fetched_at": "2026-12-01T22:39:48.530747+00:00"
     },
     "LEAS-8803": {
       "key": "LEAS-8803",
@@ -262565,14 +263137,14 @@
       "cliente": "smartduck Ferney Voltaire (Centre d’épilation laser à Ferney Voltaire)",
       "loc": "37 Av. Voltaire, 01210 Ferney-Voltaire, Francia",
       "created": "2026-11-30T14:12:32.292+0100",
-      "current_status": "Abierto",
+      "current_status": "Pendiente recogida",
       "tipo": "Stop",
       "bloq": "Sí",
-      "susti": "",
+      "susti": "Sí",
       "fventa": "",
       "consola": "C03254",
       "hp": "H03254",
-      "garantia": "",
+      "garantia": "Sí",
       "descripcion": "El equipo tiene Stop 6 y Stop 8",
       "disparos": "",
       "tec_taller": "",
@@ -262582,13 +263154,24 @@
       "motivo": [],
       "cambios": [],
       "gmap_url": "https://maps.app.goo.gl/4WFyVzjvhoHybtov7",
-      "forma_resolucion": "",
-      "gestion": "Inicio",
-      "mantenimiento": "",
+      "forma_resolucion": "Reparación en taller",
+      "gestion": "Interna",
+      "mantenimiento": "No",
       "presupuesto": "",
       "ult_comentario": "2026-11-30 Gonzalo — No me deja recepccionar, pero en garantia y hay que recoger",
-      "transitions": [],
-      "fetched_at": "2026-12-01T08:40:01.881608+00:00"
+      "transitions": [
+        [
+          "2026-12-01T14:52:54.803+0100",
+          "Abierto",
+          "Recepcionado SAT"
+        ],
+        [
+          "2026-12-01T14:52:57.182+0100",
+          "Recepcionado SAT",
+          "Pendiente recogida"
+        ]
+      ],
+      "fetched_at": "2026-12-01T22:39:48.919570+00:00"
     },
     "LEAS-8802": {
       "key": "LEAS-8802",
@@ -262596,7 +263179,7 @@
       "cliente": "Elha Novara",
       "loc": "Corso Vercelli, 1, 28100 Novara NO, Italia",
       "created": "2026-11-30T12:18:49.654+0100",
-      "current_status": "Recepcionado SAT",
+      "current_status": "Esperando respuesta cliente a presupuesto",
       "tipo": "Otros",
       "bloq": "No",
       "susti": "No",
@@ -262617,15 +263200,50 @@
       "gestion": "Externa",
       "mantenimiento": "No",
       "presupuesto": "",
-      "ult_comentario": "",
+      "ult_comentario": "2026-12-01 Gonzalo — EL PROBLEMA ES QUE SU CLINICA NO TIENE PARA PONER EL INTERLOCK EN LA PARED; NECESITAN el interlock que hace el puente",
       "transitions": [
         [
           "2026-11-30T13:04:13.993+0100",
           "Abierto",
           "Recepcionado SAT"
+        ],
+        [
+          "2026-12-01T11:18:14.178+0100",
+          "Recepcionado SAT",
+          "Abierto"
+        ],
+        [
+          "2026-12-01T11:18:26.679+0100",
+          "Abierto",
+          "Recepcionado SAT"
+        ],
+        [
+          "2026-12-01T11:18:29.071+0100",
+          "Recepcionado SAT",
+          "Pendiente definir servicio externo"
+        ],
+        [
+          "2026-12-01T11:20:29.480+0100",
+          "Pendiente definir servicio externo",
+          "Abierto"
+        ],
+        [
+          "2026-12-01T11:20:35.593+0100",
+          "Abierto",
+          "Recepcionado SAT"
+        ],
+        [
+          "2026-12-01T11:20:37.879+0100",
+          "Recepcionado SAT",
+          "Pendiente definir servicio externo"
+        ],
+        [
+          "2026-12-01T11:20:46.575+0100",
+          "Pendiente definir servicio externo",
+          "Esperando respuesta cliente a presupuesto"
         ]
       ],
-      "fetched_at": "2026-12-01T08:40:02.214343+00:00"
+      "fetched_at": "2026-12-01T22:39:49.722155+00:00"
     },
     "LEAS-8801": {
       "key": "LEAS-8801",
@@ -262656,7 +263274,7 @@
       "presupuesto": "",
       "ult_comentario": "2026-11-30 Cristina Ramirez — En cuanto les llegue la pieza de mano que reparada recogemos esta y dejamos la sustitución que tiene ya en el centro.",
       "transitions": [],
-      "fetched_at": "2026-12-01T08:40:02.617767+00:00"
+      "fetched_at": "2026-12-01T22:40:51.626930+00:00"
     },
     "LEAS-8800": {
       "key": "LEAS-8800",
@@ -262687,7 +263305,7 @@
       "presupuesto": "",
       "ult_comentario": "2026-11-30 Alejandro Vicente — Gonzalo (vía panel, 17:22): Y han llamado al centro no se avanza porque no se puede cerrar",
       "transitions": [],
-      "fetched_at": "2026-12-01T08:40:03.020815+00:00"
+      "fetched_at": "2026-12-01T22:40:51.965582+00:00"
     },
     "LEAS-8798": {
       "key": "LEAS-8798",
@@ -262765,7 +263383,7 @@
       "presupuesto": "",
       "ult_comentario": "2026-11-30 Gonzalo — Se avisa al técnico",
       "transitions": [],
-      "fetched_at": "2026-12-01T08:40:03.658468+00:00"
+      "fetched_at": "2026-12-01T22:40:52.314654+00:00"
     },
     "LEAS-8807": {
       "key": "LEAS-8807",
@@ -262773,30 +263391,66 @@
       "cliente": "Brull",
       "loc": "Begues",
       "created": "2026-11-30T18:24:25.990+0100",
-      "current_status": "Abierto",
+      "current_status": "Presupuesto preparado pendiente de enviar",
       "tipo": "Energía",
       "bloq": "No",
-      "susti": "",
+      "susti": "No",
       "fventa": "2023-07-27",
       "consola": "",
       "hp": "H00138",
-      "garantia": "",
+      "garantia": "No",
       "descripcion": "segun cliente dice que no tiene energía",
-      "disparos": "",
+      "disparos": 3965657.0,
       "tec_taller": "",
-      "asignado": "",
+      "asignado": "Francisco Fernández Porrúa",
       "importe": "",
       "tec_externo": "",
       "motivo": [],
       "cambios": [],
       "gmap_url": "https://share.google/mZTbHYvliLSDstKuI",
-      "forma_resolucion": "",
-      "gestion": "Inicio",
-      "mantenimiento": "",
+      "forma_resolucion": "Reparación en taller",
+      "gestion": "Interna",
+      "mantenimiento": "No",
       "presupuesto": "",
       "ult_comentario": "",
-      "transitions": [],
-      "fetched_at": "2026-12-01T08:40:04.188690+00:00"
+      "transitions": [
+        [
+          "2026-12-01T10:39:49.742+0100",
+          "Abierto",
+          "Recepcionado SAT"
+        ],
+        [
+          "2026-12-01T10:39:52.220+0100",
+          "Recepcionado SAT",
+          "Pendiente recogida"
+        ],
+        [
+          "2026-12-01T10:39:55.346+0100",
+          "Pendiente recogida",
+          "Gestionado transporte"
+        ],
+        [
+          "2026-12-01T11:25:42.004+0100",
+          "Gestionado transporte",
+          "Pendiente asignar técnico"
+        ],
+        [
+          "2026-12-01T13:23:28.393+0100",
+          "Pendiente asignar técnico",
+          "En cola taller"
+        ],
+        [
+          "2026-12-01T14:08:39.533+0100",
+          "En cola taller",
+          "En preparación presupuesto"
+        ],
+        [
+          "2026-12-01T14:11:14.651+0100",
+          "En preparación presupuesto",
+          "Presupuesto preparado pendiente de enviar"
+        ]
+      ],
+      "fetched_at": "2026-12-01T22:39:46.756480+00:00"
     },
     "LEAS-8806": {
       "key": "LEAS-8806",
@@ -262804,14 +263458,14 @@
       "cliente": "Leaseir SAT ( H00340 )",
       "loc": "calle michael faraday nº26 Nave 9 33211 Gijon (asturias)",
       "created": "2026-11-30T18:20:57.693+0100",
-      "current_status": "Abierto",
+      "current_status": "Pendiente asignar técnico",
       "tipo": "Puntera - Zafiro",
       "bloq": "Sí",
-      "susti": "",
+      "susti": "No",
       "fventa": "",
       "consola": "",
       "hp": "No aparece",
-      "garantia": "",
+      "garantia": "Sí",
       "descripcion": "humedad en el zafiro.",
       "disparos": "",
       "tec_taller": "",
@@ -262821,13 +263475,34 @@
       "motivo": [],
       "cambios": [],
       "gmap_url": "https://maps.app.goo.gl/rw33J7aD4hNe9Tce7",
-      "forma_resolucion": "",
-      "gestion": "Inicio",
-      "mantenimiento": "",
+      "forma_resolucion": "Reparación en taller",
+      "gestion": "Interna",
+      "mantenimiento": "No",
       "presupuesto": "",
       "ult_comentario": "",
-      "transitions": [],
-      "fetched_at": "2026-12-01T08:40:04.503546+00:00"
+      "transitions": [
+        [
+          "2026-12-01T13:52:07.779+0100",
+          "Abierto",
+          "Recepcionado SAT"
+        ],
+        [
+          "2026-12-01T13:52:10.209+0100",
+          "Recepcionado SAT",
+          "Pendiente recogida"
+        ],
+        [
+          "2026-12-01T13:52:12.316+0100",
+          "Pendiente recogida",
+          "Gestionado transporte"
+        ],
+        [
+          "2026-12-01T13:59:05.829+0100",
+          "Gestionado transporte",
+          "Pendiente asignar técnico"
+        ]
+      ],
+      "fetched_at": "2026-12-01T22:39:47.443341+00:00"
     },
     "LEAS-8805": {
       "key": "LEAS-8805",
@@ -262835,7 +263510,7 @@
       "cliente": "Epil Point Bari",
       "loc": "Piazza Umberto I, 2, 70121 Bari BA, Italia",
       "created": "2026-11-30T17:55:34.448+0100",
-      "current_status": "Recepcionado SAT",
+      "current_status": "Enviado a técnico externo",
       "tipo": "Umbilical",
       "bloq": "No",
       "susti": "No",
@@ -262848,7 +263523,7 @@
       "tec_taller": "",
       "asignado": "",
       "importe": "",
-      "tec_externo": "",
+      "tec_externo": "Sincronis",
       "motivo": [],
       "cambios": [],
       "gmap_url": "https://maps.app.goo.gl/MsFjcUaqs5swrnRn7",
@@ -262862,9 +263537,34 @@
           "2026-11-30T17:56:06.397+0100",
           "Abierto",
           "Recepcionado SAT"
+        ],
+        [
+          "2026-12-01T11:28:35.565+0100",
+          "Recepcionado SAT",
+          "Abierto"
+        ],
+        [
+          "2026-12-01T11:28:49.294+0100",
+          "Abierto",
+          "Recepcionado SAT"
+        ],
+        [
+          "2026-12-01T11:28:51.789+0100",
+          "Recepcionado SAT",
+          "Pendiente definir servicio externo"
+        ],
+        [
+          "2026-12-01T11:29:10.932+0100",
+          "Pendiente definir servicio externo",
+          "Esperando respuesta cliente a presupuesto"
+        ],
+        [
+          "2026-12-01T11:29:37.750+0100",
+          "Esperando respuesta cliente a presupuesto",
+          "Enviado a técnico externo"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:06.405212+00:00"
+      "fetched_at": "2026-12-01T22:39:48.211111+00:00"
     },
     "LEAS-8809": {
       "key": "LEAS-8809",
@@ -262906,7 +263606,439 @@
           "Pendiente agendar llamada"
         ]
       ],
-      "fetched_at": "2026-12-01T08:39:05.820844+00:00"
+      "fetched_at": "2026-12-01T22:39:45.934574+00:00"
+    },
+    "LEAS-8849": {
+      "key": "LEAS-8849",
+      "summary": "Petición de servicio técnico",
+      "cliente": "Smart Duck ( C03396 H03396 )",
+      "loc": "56 Rte Nationale, 41350 Saint-Gervais-la-Forêt, Francia",
+      "created": "2026-12-01T18:29:37.317+0100",
+      "current_status": "Abierto",
+      "tipo": "Stop",
+      "bloq": "Sí",
+      "susti": "",
+      "fventa": "",
+      "consola": "",
+      "hp": "",
+      "garantia": "",
+      "descripcion": "stop 8 en el arranque",
+      "disparos": "",
+      "tec_taller": "",
+      "asignado": "",
+      "importe": "",
+      "tec_externo": "",
+      "motivo": [],
+      "cambios": [],
+      "gmap_url": "https://maps.app.goo.gl/zqydTcuZoVP6LZPC7",
+      "forma_resolucion": "",
+      "gestion": "Inicio",
+      "mantenimiento": "",
+      "presupuesto": "",
+      "ult_comentario": "",
+      "transitions": [],
+      "fetched_at": "2026-12-01T22:39:38.717315+00:00"
+    },
+    "LEAS-8848": {
+      "key": "LEAS-8848",
+      "summary": "Petición de servicio técnico",
+      "cliente": "SinVello! Madrid - Hortaleza",
+      "loc": "C/ de Alcorisa, 65, Madrid",
+      "created": "2026-12-01T17:27:55.647+0100",
+      "current_status": "Abierto",
+      "tipo": "Otros",
+      "bloq": "No",
+      "susti": "",
+      "fventa": "2025-07-02",
+      "consola": "C00764",
+      "hp": "H00764",
+      "garantia": "",
+      "descripcion": "TEMPERATURA Y UMBILICAL",
+      "disparos": "",
+      "tec_taller": "",
+      "asignado": "",
+      "importe": "",
+      "tec_externo": "",
+      "motivo": [],
+      "cambios": [],
+      "gmap_url": "https://www.google.com/maps/search/?api=1&query=SinVello!%20Madrid%20-%20Hortaleza%2C%20C%2F%20de%20Alcorisa%2C%2065%2C%20Madrid",
+      "forma_resolucion": "",
+      "gestion": "Inicio",
+      "mantenimiento": "",
+      "presupuesto": "",
+      "ult_comentario": "",
+      "transitions": [],
+      "fetched_at": "2026-12-01T22:39:39.518248+00:00"
+    },
+    "LEAS-8844": {
+      "key": "LEAS-8844",
+      "summary": "Petición de servicio técnico",
+      "cliente": "Elha Baricentro",
+      "loc": "Centro Comercial Baricentro, 08210 Barberà del Vallès, Barcelona",
+      "created": "2026-12-01T16:39:18.108+0100",
+      "current_status": "Abierto",
+      "tipo": "Umbilical",
+      "bloq": "No",
+      "susti": "",
+      "fventa": "2021-06-25",
+      "consola": "-",
+      "hp": "40340",
+      "garantia": "",
+      "descripcion": "El manípulo 40340 tiene el umbilical suelto",
+      "disparos": "",
+      "tec_taller": "",
+      "asignado": "",
+      "importe": "",
+      "tec_externo": "",
+      "motivo": [],
+      "cambios": [],
+      "gmap_url": "https://maps.app.goo.gl/g35CygnyawxaEmoy9",
+      "forma_resolucion": "",
+      "gestion": "Inicio",
+      "mantenimiento": "",
+      "presupuesto": "",
+      "ult_comentario": "2026-12-01 Gonzalo — Se envian tornillos",
+      "transitions": [],
+      "fetched_at": "2026-12-01T22:39:40.264919+00:00"
+    },
+    "LEAS-8842": {
+      "key": "LEAS-8842",
+      "summary": "Petición de servicio técnico",
+      "cliente": "SinVello! Madrid - Hortaleza",
+      "loc": "C/ de Alcorisa, 65, Madrid",
+      "created": "2026-12-01T16:19:25.089+0100",
+      "current_status": "Cancelado",
+      "tipo": "Temperatura",
+      "bloq": "No",
+      "susti": "",
+      "fventa": "2025-07-02",
+      "consola": "C00764",
+      "hp": "H00764",
+      "garantia": "",
+      "descripcion": "Se les para por temperatura el equipo, y les aparece muy de continuo el tick en naranja de la puntera en mitad de sesion.",
+      "disparos": "",
+      "tec_taller": "",
+      "asignado": "",
+      "importe": "",
+      "tec_externo": "",
+      "motivo": [],
+      "cambios": [],
+      "gmap_url": "https://www.google.com/maps/search/?api=1&query=SinVello!%20Madrid%20-%20Hortaleza%2C%20C%2F%20de%20Alcorisa%2C%2065%2C%20Madrid",
+      "forma_resolucion": "",
+      "gestion": "Inicio",
+      "mantenimiento": "",
+      "presupuesto": "",
+      "ult_comentario": "2026-12-01 Gonzalo — Abren otra con el umbilical, que está roto",
+      "transitions": [
+        [
+          "2026-12-01T17:23:23.466+0100",
+          "Abierto",
+          "Cancelado"
+        ]
+      ],
+      "fetched_at": "2026-12-01T22:39:41.108934+00:00"
+    },
+    "LEAS-8841": {
+      "key": "LEAS-8841",
+      "summary": "Petición de servicio técnico",
+      "cliente": "Elha Elexabarri Bilbao",
+      "loc": "Elexabarri Kalea, 3, Errekalde, 48002 Bilbao, Bizkaia",
+      "created": "2026-12-01T16:17:57.026+0100",
+      "current_status": "Abierto",
+      "tipo": "Pantalla",
+      "bloq": "No",
+      "susti": "",
+      "fventa": "",
+      "consola": "03362",
+      "hp": "03362",
+      "garantia": "",
+      "descripcion": "Les ha salido una linea vertical negra, no molesta al trabajar por ahora",
+      "disparos": "",
+      "tec_taller": "",
+      "asignado": "",
+      "importe": "",
+      "tec_externo": "",
+      "motivo": [],
+      "cambios": [],
+      "gmap_url": "https://maps.app.goo.gl/oduvqaND7WDiCGw68",
+      "forma_resolucion": "",
+      "gestion": "Inicio",
+      "mantenimiento": "",
+      "presupuesto": "",
+      "ult_comentario": "",
+      "transitions": [],
+      "fetched_at": "2026-12-01T22:39:41.859096+00:00"
+    },
+    "LEAS-8840": {
+      "key": "LEAS-8840",
+      "summary": "Petición de servicio técnico",
+      "cliente": "Epil Point Prato",
+      "loc": "Italia",
+      "created": "2026-12-01T15:46:02.177+0100",
+      "current_status": "Pendiente definir servicio externo",
+      "tipo": "Placa",
+      "bloq": "Sí",
+      "susti": "Sí",
+      "fventa": "2024-04-18",
+      "consola": "91351",
+      "hp": "40635",
+      "garantia": "Sí",
+      "descripcion": "saltó stop3 y ahora emite la luz del disparo muy tenue",
+      "disparos": "",
+      "tec_taller": "",
+      "asignado": "",
+      "importe": "",
+      "tec_externo": "",
+      "motivo": [],
+      "cambios": [],
+      "gmap_url": "https://maps.app.goo.gl/Sx6KxZH3jfsJctzh6",
+      "forma_resolucion": "Técnico externo",
+      "gestion": "Externa",
+      "mantenimiento": "No",
+      "presupuesto": "",
+      "ult_comentario": "",
+      "transitions": [
+        [
+          "2026-12-01T17:08:33.443+0100",
+          "Abierto",
+          "Recepcionado SAT"
+        ],
+        [
+          "2026-12-01T17:08:35.973+0100",
+          "Recepcionado SAT",
+          "Pendiente definir servicio externo"
+        ],
+        [
+          "2026-12-01T17:08:43.185+0100",
+          "Pendiente definir servicio externo",
+          "Abierto"
+        ],
+        [
+          "2026-12-01T17:08:49.804+0100",
+          "Abierto",
+          "Recepcionado SAT"
+        ],
+        [
+          "2026-12-01T17:08:51.828+0100",
+          "Recepcionado SAT",
+          "Pendiente definir servicio externo"
+        ]
+      ],
+      "fetched_at": "2026-12-01T22:39:42.607267+00:00"
+    },
+    "LEAS-8839": {
+      "key": "LEAS-8839",
+      "summary": "Petición de servicio técnico",
+      "cliente": "Elha Alcalde Porqueres",
+      "loc": "Av. Alcalde Porqueres, 15, 25008 Lleida",
+      "created": "2026-12-01T15:06:39.309+0100",
+      "current_status": "Pendiente recogida",
+      "tipo": "Stop",
+      "bloq": "Sí",
+      "susti": "No",
+      "fventa": "2021-02-02",
+      "consola": "-",
+      "hp": "40286",
+      "garantia": "No",
+      "descripcion": "Stop 6 en el manípulo",
+      "disparos": "",
+      "tec_taller": "",
+      "asignado": "",
+      "importe": "",
+      "tec_externo": "",
+      "motivo": [],
+      "cambios": [],
+      "gmap_url": "https://maps.app.goo.gl/Aa9FRfFEq7F1zjP37",
+      "forma_resolucion": "Reparación en taller",
+      "gestion": "Interna",
+      "mantenimiento": "No",
+      "presupuesto": "",
+      "ult_comentario": "2026-12-01 Gonzalo — Mejor enviarlo a taller",
+      "transitions": [
+        [
+          "2026-12-01T16:28:40.486+0100",
+          "Abierto",
+          "Recepcionado SAT"
+        ],
+        [
+          "2026-12-01T16:28:42.683+0100",
+          "Recepcionado SAT",
+          "Pendiente recogida"
+        ]
+      ],
+      "fetched_at": "2026-12-01T22:39:43.023201+00:00"
+    },
+    "LEAS-8838": {
+      "key": "LEAS-8838",
+      "summary": "Petición de servicio técnico",
+      "cliente": "Epil Point Taranto",
+      "loc": "Italia",
+      "created": "2026-12-01T14:58:23.039+0100",
+      "current_status": "Abierto",
+      "tipo": "Umbilical",
+      "bloq": "No",
+      "susti": "",
+      "fventa": "2022-12-12",
+      "consola": "",
+      "hp": "40470",
+      "garantia": "",
+      "descripcion": "Umbilical roto zona empuñadura",
+      "disparos": "",
+      "tec_taller": "",
+      "asignado": "",
+      "importe": "",
+      "tec_externo": "",
+      "motivo": [],
+      "cambios": [],
+      "gmap_url": "https://maps.app.goo.gl/ybKtsNpqgVHfuCwT8",
+      "forma_resolucion": "",
+      "gestion": "Inicio",
+      "mantenimiento": "",
+      "presupuesto": "E262383",
+      "ult_comentario": "2026-12-01 Isaac Sanchez",
+      "transitions": [],
+      "fetched_at": "2026-12-01T22:39:43.400338+00:00",
+      "presupuesto_status_raw": 0,
+      "presupuesto_estado": "Pendiente",
+      "factura": "",
+      "factura_importe": null,
+      "factura_cobrado": null,
+      "factura_pendiente": null,
+      "factura_estado": "",
+      "factura_fecha_venc": null
+    },
+    "LEAS-8829": {
+      "key": "LEAS-8829",
+      "summary": "Petición de servicio técnico",
+      "cliente": "Clinica Otro nivel",
+      "loc": "Carrer Fèlix Laorden García, 2, 03202 Elx, Alicante",
+      "created": "2026-12-01T12:32:01.499+0100",
+      "current_status": "Pendiente recogida",
+      "tipo": "Stop",
+      "bloq": "Sí",
+      "susti": "Sí",
+      "fventa": "2025-05-11",
+      "consola": "",
+      "hp": "30822",
+      "garantia": "Sí",
+      "descripcion": "el equipo da Stp 6y stop 3",
+      "disparos": "",
+      "tec_taller": "",
+      "asignado": "",
+      "importe": "",
+      "tec_externo": "",
+      "motivo": [],
+      "cambios": [],
+      "gmap_url": "https://maps.app.goo.gl/RrwD9AbzQSLaAt9QA",
+      "forma_resolucion": "Reparación en taller",
+      "gestion": "Interna",
+      "mantenimiento": "No",
+      "presupuesto": "",
+      "ult_comentario": "",
+      "transitions": [
+        [
+          "2026-12-01T12:57:20.703+0100",
+          "Abierto",
+          "Recepcionado SAT"
+        ],
+        [
+          "2026-12-01T12:57:23.072+0100",
+          "Recepcionado SAT",
+          "Pendiente recogida"
+        ],
+        [
+          "2026-12-01T12:58:05.840+0100",
+          "Pendiente recogida",
+          "Gestionado transporte"
+        ],
+        [
+          "2026-12-01T12:58:09.138+0100",
+          "Gestionado transporte",
+          "Pendiente recogida"
+        ]
+      ],
+      "fetched_at": "2026-12-01T22:39:44.013781+00:00"
+    },
+    "LEAS-8828": {
+      "key": "LEAS-8828",
+      "summary": "Petición de servicio técnico",
+      "cliente": "Epil Point Piacenza",
+      "loc": "Italia",
+      "created": "2026-12-01T12:29:07.381+0100",
+      "current_status": "Pendiente definir servicio externo",
+      "tipo": "Umbilical",
+      "bloq": "No",
+      "susti": "No",
+      "fventa": "",
+      "consola": "",
+      "hp": "",
+      "garantia": "No",
+      "descripcion": "Umbilical roto zona empuñadura",
+      "disparos": "",
+      "tec_taller": "",
+      "asignado": "",
+      "importe": "",
+      "tec_externo": "",
+      "motivo": [],
+      "cambios": [],
+      "gmap_url": "https://maps.app.goo.gl/njhgMEqeeSbnh7wT8",
+      "forma_resolucion": "Técnico externo",
+      "gestion": "Externa",
+      "mantenimiento": "No",
+      "presupuesto": "E262382",
+      "ult_comentario": "2026-12-01 Isaac Sanchez",
+      "transitions": [
+        [
+          "2026-12-01T13:19:24.124+0100",
+          "Abierto",
+          "Recepcionado SAT"
+        ],
+        [
+          "2026-12-01T13:19:26.578+0100",
+          "Recepcionado SAT",
+          "Pendiente definir servicio externo"
+        ]
+      ],
+      "fetched_at": "2026-12-01T22:39:44.816264+00:00",
+      "presupuesto_status_raw": 0,
+      "presupuesto_estado": "Pendiente",
+      "factura": "",
+      "factura_importe": null,
+      "factura_cobrado": null,
+      "factura_pendiente": null,
+      "factura_estado": "",
+      "factura_fecha_venc": null
+    },
+    "LEAS-8814": {
+      "key": "LEAS-8814",
+      "summary": "Petición de servicio técnico",
+      "cliente": "Centro Unico Libia",
+      "loc": "Viale Libia, 145/147, 00199 Roma (zona Roma Nord).",
+      "created": "2026-12-01T11:12:12.891+0100",
+      "current_status": "Abierto",
+      "tipo": "Otros",
+      "bloq": "Sí",
+      "susti": "",
+      "fventa": "",
+      "consola": "",
+      "hp": "",
+      "garantia": "",
+      "descripcion": "La pieza de mano BS tiene el umbilical roto, se tiene que recoger  BS-022",
+      "disparos": "",
+      "tec_taller": "",
+      "asignado": "",
+      "importe": "",
+      "tec_externo": "",
+      "motivo": [],
+      "cambios": [],
+      "gmap_url": "https://maps.app.goo.gl/Cnnm4HuJB6pcuzwM9",
+      "forma_resolucion": "",
+      "gestion": "Inicio",
+      "mantenimiento": "",
+      "presupuesto": "",
+      "ult_comentario": "2026-12-01 Gonzalo — Se envia una pieza de mano de sust BS → SUSTBS-005",
+      "transitions": [],
+      "fetched_at": "2026-12-01T22:39:45.213432+00:00"
     }
   }
 }
