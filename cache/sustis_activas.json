@@ -1,10 +1,25 @@
 {
   "_meta": {
-    "last_fetched_at": "2026-12-02T07:06:33.434960+00:00",
+    "last_fetched_at": "2026-12-02T12:01:21.443916+00:00",
     "schema_version": 1,
-    "count": 65
+    "count": 64
   },
   "items": [
+    {
+      "key": "LEAS-8858",
+      "subtask_status": "Solicitado",
+      "cliente": "SinVello! Madrid - Hortaleza",
+      "loc": "C/ de Alcorisa, 65, Madrid",
+      "consola_susti": null,
+      "manipulo_susti": null,
+      "fecha_envio": null,
+      "parent_key": "LEAS-8848",
+      "parent_status": "Pendiente recogida",
+      "parent_cliente": "SinVello! Madrid - Hortaleza",
+      "consola_averiada": "C00764",
+      "manipulo_averiado": "H00764",
+      "modelo": ""
+    },
     {
       "key": "LEAS-8847",
       "subtask_status": "Solicitado",
@@ -314,7 +329,7 @@
       "manipulo_susti": "SUST55362",
       "fecha_envio": "2026-11-23T13:08:00.000+0100",
       "parent_key": "LEAS-8607",
-      "parent_status": "Inspección de salida",
+      "parent_status": "Devuelto a cliente",
       "parent_cliente": "SinVello! Albacete",
       "consola_averiada": "C00869",
       "manipulo_averiado": "H00869",
@@ -419,7 +434,7 @@
       "manipulo_susti": "30074",
       "fecha_envio": "2026-11-16T18:49:00.000+0100",
       "parent_key": "LEAS-8478",
-      "parent_status": "Inspección de salida",
+      "parent_status": "Devuelto a cliente",
       "parent_cliente": "Zugan Tolosa",
       "consola_averiada": "",
       "manipulo_averiado": "30496",
@@ -434,7 +449,7 @@
       "manipulo_susti": "sust55361",
       "fecha_envio": "2026-11-14T11:24:00.000+0100",
       "parent_key": "LEAS-8493",
-      "parent_status": "En reparación",
+      "parent_status": "Inspección de salida",
       "parent_cliente": "SinVello Zaragoza Goya",
       "consola_averiada": "C03021",
       "manipulo_averiado": "H03021",
@@ -629,7 +644,7 @@
       "manipulo_susti": "sustdual010",
       "fecha_envio": "2026-11-03T09:58:00.000+0100",
       "parent_key": "LEAS-8286",
-      "parent_status": "En reparación",
+      "parent_status": "Inspección de salida",
       "parent_cliente": "SinVello Andujar",
       "consola_averiada": "91241",
       "manipulo_averiado": "30559",
@@ -801,21 +816,6 @@
       "modelo": "XCell HR"
     },
     {
-      "key": "LEAS-8095",
-      "subtask_status": "En préstamo",
-      "cliente": "Epil Point Bergamo",
-      "loc": "Via Sant'Alessandro, 5, 24122 Bergamo BG, Italia",
-      "consola_susti": "SUSTMHR014",
-      "manipulo_susti": null,
-      "fecha_envio": "2026-10-21T09:57:00.000+0200",
-      "parent_key": "LEAS-8093",
-      "parent_status": "Resuelto",
-      "parent_cliente": "Epil Point Bergamo",
-      "consola_averiada": "91358",
-      "manipulo_averiado": "",
-      "modelo": "MHR"
-    },
-    {
       "key": "LEAS-8104",
       "subtask_status": "En préstamo",
       "cliente": "Pro Laser Tenerife ( 91420 30859 )",
@@ -829,21 +829,6 @@
       "consola_averiada": "",
       "manipulo_averiado": "",
       "modelo": "XCell HR"
-    },
-    {
-      "key": "LEAS-7880",
-      "subtask_status": "Equipo devuelto",
-      "cliente": "Nantara Laser (Solmanía)",
-      "loc": "Segovia",
-      "consola_susti": null,
-      "manipulo_susti": "40565",
-      "fecha_envio": "2026-10-09T14:17:00.000+0200",
-      "parent_key": "LEAS-7879",
-      "parent_status": "Resuelto",
-      "parent_cliente": "Nantara Laser (Solmanía)",
-      "consola_averiada": "",
-      "manipulo_averiado": "40057",
-      "modelo": ""
     },
     {
       "key": "LEAS-7924",
