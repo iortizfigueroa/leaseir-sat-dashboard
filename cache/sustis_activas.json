@@ -1,13 +1,13 @@
 {
   "_meta": {
-    "last_fetched_at": "2026-12-03T11:50:01.172598+00:00",
+    "last_fetched_at": "2026-12-03T16:07:43.341860+00:00",
     "schema_version": 1,
     "count": 66
   },
   "items": [
     {
       "key": "LEAS-8869",
-      "subtask_status": "Solicitado",
+      "subtask_status": "Esperando respuesta cliente a presupuesto",
       "cliente": "Med Splau Barcelona  ( 40579 )",
       "loc": "Av. del Baix Llobregat, s/n, 08940 Cornellà de Llobregat, Barcelona",
       "consola_susti": null,
@@ -18,21 +18,6 @@
       "parent_cliente": "Med Splau Barcelona  ( 40579 )",
       "consola_averiada": "",
       "manipulo_averiado": "No aparece",
-      "modelo": ""
-    },
-    {
-      "key": "LEAS-8858",
-      "subtask_status": "Solicitado",
-      "cliente": "SinVello! Madrid - Hortaleza",
-      "loc": "C/ de Alcorisa, 65, Madrid",
-      "consola_susti": null,
-      "manipulo_susti": null,
-      "fecha_envio": null,
-      "parent_key": "LEAS-8848",
-      "parent_status": "Pendiente recogida",
-      "parent_cliente": "SinVello! Madrid - Hortaleza",
-      "consola_averiada": "C00764",
-      "manipulo_averiado": "H00764",
       "modelo": ""
     },
     {
@@ -201,6 +186,36 @@
       "modelo": ""
     },
     {
+      "key": "LEAS-8858",
+      "subtask_status": "Equipo enviado",
+      "cliente": "SinVello! Madrid - Hortaleza",
+      "loc": "C/ de Alcorisa, 65, Madrid",
+      "consola_susti": "91127",
+      "manipulo_susti": "SUSTDUAL040",
+      "fecha_envio": "2026-12-03T17:00:00.000+0100",
+      "parent_key": "LEAS-8848",
+      "parent_status": "Pendiente recogida",
+      "parent_cliente": "SinVello! Madrid - Hortaleza",
+      "consola_averiada": "C00764",
+      "manipulo_averiado": "H00764",
+      "modelo": "MHR Dual"
+    },
+    {
+      "key": "LEAS-8885",
+      "subtask_status": "Equipo enviado",
+      "cliente": "Elha Reina María Mallorca",
+      "loc": "Carrer de la Reina Maria Cristina, 9, Norte, 07004 Palma, Illes Balears",
+      "consola_susti": "SUSTMHR030",
+      "manipulo_susti": null,
+      "fecha_envio": "2026-12-03T14:31:00.000+0100",
+      "parent_key": "LEAS-8866",
+      "parent_status": "Pendiente recogida",
+      "parent_cliente": "Elha Reina María Mallorca",
+      "consola_averiada": "90903",
+      "manipulo_averiado": "-",
+      "modelo": "MHR"
+    },
+    {
       "key": "LEAS-8845",
       "subtask_status": "Equipo enviado",
       "cliente": "",
@@ -277,7 +292,7 @@
     },
     {
       "key": "LEAS-8628",
-      "subtask_status": "Equipo enviado",
+      "subtask_status": "En préstamo",
       "cliente": "SinVello! Elche",
       "loc": "C/ Fra Jaume Torre, 40, Elche",
       "consola_susti": null,
@@ -487,10 +502,10 @@
     },
     {
       "key": "LEAS-8421",
-      "subtask_status": "Gestionada recogida",
+      "subtask_status": "Equipo devuelto",
       "cliente": "SinVello Zoco",
       "loc": "Av. de Manolete, 2, Poniente Sur, 14005 Córdoba",
-      "consola_susti": "91117",
+      "consola_susti": "91127",
       "manipulo_susti": "SUSTDUAL040",
       "fecha_envio": "2026-11-13T14:18:00.000+0100",
       "parent_key": "LEAS-8414",
@@ -532,33 +547,18 @@
     },
     {
       "key": "LEAS-8306",
-      "subtask_status": "En préstamo",
+      "subtask_status": "Gestionada recogida",
       "cliente": "Malie Urbil",
       "loc": "Bo. Txiki-Erdi, 7, 20170 Usurbil, Gipuzkoa",
       "consola_susti": null,
       "manipulo_susti": "SUSTQUAD035",
       "fecha_envio": "2026-11-11T17:00:00.000+0100",
       "parent_key": "LEAS-8305",
-      "parent_status": "Devuelto a cliente",
+      "parent_status": "Resuelto",
       "parent_cliente": "Malie Urbil",
       "consola_averiada": "",
       "manipulo_averiado": "40288",
       "modelo": "MHR Quad"
-    },
-    {
-      "key": "LEAS-8451",
-      "subtask_status": "En préstamo",
-      "cliente": "Beleco Fan Mallorca",
-      "loc": "FAN Mallorca Shopping, Carrer del Cardenal Rossell, 168, local 7 (lo-8, Platja de Palma i Pla de Sant Jordi, 07007 Palma, Balearic Islands",
-      "consola_susti": "sustmhr030",
-      "manipulo_susti": null,
-      "fecha_envio": "2026-11-11T10:10:00.000+0100",
-      "parent_key": "LEAS-8449",
-      "parent_status": "Resuelto",
-      "parent_cliente": "Beleco Fan Mallorca",
-      "consola_averiada": "91130",
-      "manipulo_averiado": "",
-      "modelo": "MHR"
     },
     {
       "key": "LEAS-8231",
@@ -637,7 +637,7 @@
     },
     {
       "key": "LEAS-8289",
-      "subtask_status": "Gestionada recogida",
+      "subtask_status": "Equipo devuelto",
       "cliente": "SinVello Cartagena",
       "loc": "C. Jiménez de la Espada, 67, 30203 Cartagena, Murcia",
       "consola_susti": null,
@@ -719,7 +719,7 @@
       "manipulo_susti": "H01061",
       "fecha_envio": "2026-10-29T13:34:00.000+0100",
       "parent_key": "LEAS-8172",
-      "parent_status": "En reparación",
+      "parent_status": "Devuelto a cliente",
       "parent_cliente": "SinVello Tomares",
       "consola_averiada": "C00260",
       "manipulo_averiado": "H00260",
@@ -884,7 +884,7 @@
       "manipulo_susti": "40481",
       "fecha_envio": "2026-10-08T17:00:00.000+0200",
       "parent_key": "LEAS-7824",
-      "parent_status": "Inspección de salida",
+      "parent_status": "Devuelto a cliente",
       "parent_cliente": "Elha Obispo",
       "consola_averiada": "C00520",
       "manipulo_averiado": "H00520",
