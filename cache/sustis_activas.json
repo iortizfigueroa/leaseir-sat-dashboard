@@ -1,10 +1,25 @@
 {
   "_meta": {
-    "last_fetched_at": "2026-12-03T03:51:28.937525+00:00",
+    "last_fetched_at": "2026-12-03T11:50:01.172598+00:00",
     "schema_version": 1,
-    "count": 64
+    "count": 66
   },
   "items": [
+    {
+      "key": "LEAS-8869",
+      "subtask_status": "Solicitado",
+      "cliente": "Med Splau Barcelona  ( 40579 )",
+      "loc": "Av. del Baix Llobregat, s/n, 08940 Cornellà de Llobregat, Barcelona",
+      "consola_susti": null,
+      "manipulo_susti": null,
+      "fecha_envio": null,
+      "parent_key": "LEAS-8867",
+      "parent_status": "Pendiente recogida",
+      "parent_cliente": "Med Splau Barcelona  ( 40579 )",
+      "consola_averiada": "",
+      "manipulo_averiado": "No aparece",
+      "modelo": ""
+    },
     {
       "key": "LEAS-8858",
       "subtask_status": "Solicitado",
@@ -246,6 +261,21 @@
       "modelo": ""
     },
     {
+      "key": "LEAS-8872",
+      "subtask_status": "En préstamo",
+      "cliente": "Savinne Clinics | Arturo Soria",
+      "loc": "Plaza, C. de Arturo Soria, 126, Cdad. Lineal, 28043 Madrid",
+      "consola_susti": "sustmhr025",
+      "manipulo_susti": "40551",
+      "fecha_envio": "2026-11-27T10:31:00.000+0100",
+      "parent_key": "LEAS-8790",
+      "parent_status": "Gestionado transporte",
+      "parent_cliente": "Savinne Clinics | Arturo Soria",
+      "consola_averiada": "",
+      "manipulo_averiado": "",
+      "modelo": "MHR"
+    },
+    {
       "key": "LEAS-8628",
       "subtask_status": "Equipo enviado",
       "cliente": "SinVello! Elche",
@@ -404,7 +434,7 @@
       "manipulo_susti": "40056",
       "fecha_envio": "2026-11-18T13:39:00.000+0100",
       "parent_key": "LEAS-8547",
-      "parent_status": "Presupuesto preparado pendiente de enviar",
+      "parent_status": "Pendiente confirmación presupuesto",
       "parent_cliente": "Sinvello Valladolid",
       "consola_averiada": "C00312",
       "manipulo_averiado": "H00312",
@@ -419,7 +449,7 @@
       "manipulo_susti": "40498",
       "fecha_envio": "2026-11-18T13:28:00.000+0100",
       "parent_key": "LEAS-8548",
-      "parent_status": "En preparación presupuesto",
+      "parent_status": "Pendiente confirmación presupuesto",
       "parent_cliente": "SinVello Torrejon de Ardoz",
       "consola_averiada": "C00402",
       "manipulo_averiado": "H00402",
@@ -524,7 +554,7 @@
       "manipulo_susti": null,
       "fecha_envio": "2026-11-11T10:10:00.000+0100",
       "parent_key": "LEAS-8449",
-      "parent_status": "Devuelto a cliente",
+      "parent_status": "Resuelto",
       "parent_cliente": "Beleco Fan Mallorca",
       "consola_averiada": "91130",
       "manipulo_averiado": "",
@@ -539,7 +569,7 @@
       "manipulo_susti": "H00591",
       "fecha_envio": "2026-11-10T17:00:00.000+0100",
       "parent_key": "LEAS-8214",
-      "parent_status": "Pendiente confirmación presupuesto",
+      "parent_status": "En reparación",
       "parent_cliente": "SinVello Badajoz",
       "consola_averiada": "C00673",
       "manipulo_averiado": "H00673",
@@ -629,7 +659,7 @@
       "manipulo_susti": "sustdual019",
       "fecha_envio": "2026-11-04T11:56:00.000+0100",
       "parent_key": "LEAS-8227",
-      "parent_status": "Pendiente confirmación presupuesto",
+      "parent_status": "Esperando inicio reparación",
       "parent_cliente": "Clinica Indalo Santurci",
       "consola_averiada": "90250",
       "manipulo_averiado": "20103",
@@ -689,7 +719,7 @@
       "manipulo_susti": "H01061",
       "fecha_envio": "2026-10-29T13:34:00.000+0100",
       "parent_key": "LEAS-8172",
-      "parent_status": "Esperando inicio reparación",
+      "parent_status": "En reparación",
       "parent_cliente": "SinVello Tomares",
       "consola_averiada": "C00260",
       "manipulo_averiado": "H00260",
