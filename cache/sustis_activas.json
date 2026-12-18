@@ -1,10 +1,25 @@
 {
   "_meta": {
-    "last_fetched_at": "2026-12-17T22:23:48.356761+00:00",
+    "last_fetched_at": "2026-12-18T10:35:37.929188+00:00",
     "schema_version": 1,
-    "count": 72
+    "count": 73
   },
   "items": [
+    {
+      "key": "LEAS-9098",
+      "subtask_status": "Solicitado",
+      "cliente": "Avanti Los Realejos",
+      "loc": "Edf. Lasa, C. la Longuera, Local 3, 38410 Los Realejos, Santa Cruz de Tenerife",
+      "consola_susti": null,
+      "manipulo_susti": null,
+      "fecha_envio": null,
+      "parent_key": "LEAS-8975",
+      "parent_status": "Pendiente recogida",
+      "parent_cliente": "Avanti Los Realejos",
+      "consola_averiada": "",
+      "manipulo_averiado": "",
+      "modelo": ""
+    },
     {
       "key": "LEAS-9089",
       "subtask_status": "Solicitado",
@@ -359,7 +374,7 @@
       "manipulo_susti": "55361",
       "fecha_envio": "2026-12-10T17:00:00.000+0100",
       "parent_key": "LEAS-8787",
-      "parent_status": "Pendiente recogida",
+      "parent_status": "Gestionado transporte",
       "parent_cliente": "Smart Duck Rennes C03428",
       "consola_averiada": "No aparece",
       "manipulo_averiado": "No aparece",
@@ -464,7 +479,7 @@
       "manipulo_susti": null,
       "fecha_envio": "2026-12-03T14:31:00.000+0100",
       "parent_key": "LEAS-8866",
-      "parent_status": "En cola taller",
+      "parent_status": "Presupuesto preparado pendiente de enviar",
       "parent_cliente": "Elha Reina María Mallorca",
       "consola_averiada": "90903",
       "manipulo_averiado": "-",
@@ -547,14 +562,14 @@
     },
     {
       "key": "LEAS-8872",
-      "subtask_status": "En préstamo",
+      "subtask_status": "Gestionada recogida",
       "cliente": "Savinne Clinics | Arturo Soria",
       "loc": "Plaza, C. de Arturo Soria, 126, Cdad. Lineal, 28043 Madrid",
       "consola_susti": "sustmhr025",
       "manipulo_susti": "40551",
       "fecha_envio": "2026-11-27T10:31:00.000+0100",
       "parent_key": "LEAS-8790",
-      "parent_status": "Devuelto a cliente",
+      "parent_status": "Resuelto",
       "parent_cliente": "Savinne Clinics | Arturo Soria",
       "consola_averiada": "",
       "manipulo_averiado": "40569",
