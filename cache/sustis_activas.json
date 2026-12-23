@@ -1,8 +1,8 @@
 {
   "_meta": {
-    "last_fetched_at": "2026-12-23T11:30:41.897535+00:00",
+    "last_fetched_at": "2026-12-23T16:46:33.225989+00:00",
     "schema_version": 1,
-    "count": 73
+    "count": 74
   },
   "items": [
     {
@@ -18,21 +18,6 @@
       "parent_cliente": "Zurimed Parque principado",
       "consola_averiada": "",
       "manipulo_averiado": "",
-      "modelo": ""
-    },
-    {
-      "key": "LEAS-9111",
-      "subtask_status": "Solicitado",
-      "cliente": "Centro Unico Boccea",
-      "loc": "Via di Boccea, 122, 00166 Roma RM, Italia",
-      "consola_susti": null,
-      "manipulo_susti": null,
-      "fecha_envio": null,
-      "parent_key": "LEAS-9110",
-      "parent_status": "Pendiente recogida",
-      "parent_cliente": "Centro Unico Boccea",
-      "consola_averiada": "",
-      "manipulo_averiado": "SUST003",
       "modelo": ""
     },
     {
@@ -201,6 +186,21 @@
       "modelo": ""
     },
     {
+      "key": "LEAS-9111",
+      "subtask_status": "En préstamo",
+      "cliente": "Centro Unico Boccea",
+      "loc": "Via di Boccea, 122, 00166 Roma RM, Italia",
+      "consola_susti": null,
+      "manipulo_susti": "BS0023",
+      "fecha_envio": "2026-12-23T17:00:00.000+0100",
+      "parent_key": "LEAS-9110",
+      "parent_status": "Pendiente recogida",
+      "parent_cliente": "Centro Unico Boccea",
+      "consola_averiada": "",
+      "manipulo_averiado": "SUST003",
+      "modelo": ""
+    },
+    {
       "key": "LEAS-9098",
       "subtask_status": "Equipo enviado",
       "cliente": "Avanti Los Realejos",
@@ -229,6 +229,21 @@
       "consola_averiada": "",
       "manipulo_averiado": "H00258",
       "modelo": "XCell HR"
+    },
+    {
+      "key": "LEAS-9162",
+      "subtask_status": "Equipo enviado",
+      "cliente": "Centro Unico Porta di Roma BSSUST012",
+      "loc": "Via Alberto Lionello, 201, 00139 Roma RM, Italia",
+      "consola_susti": null,
+      "manipulo_susti": "BS0033",
+      "fecha_envio": "2026-12-22T00:30:00.000+0100",
+      "parent_key": "LEAS-9125",
+      "parent_status": "Pendiente recogida",
+      "parent_cliente": "Centro Unico Porta di Roma BSSUST012",
+      "consola_averiada": "",
+      "manipulo_averiado": "BSSUST012",
+      "modelo": ""
     },
     {
       "key": "LEAS-9120",
@@ -344,7 +359,7 @@
       "manipulo_susti": null,
       "fecha_envio": "2026-12-15T17:00:00.000+0100",
       "parent_key": "LEAS-9025",
-      "parent_status": "Pendiente asignar técnico",
+      "parent_status": "En cola taller",
       "parent_cliente": "Malie Urbil",
       "consola_averiada": "90601",
       "manipulo_averiado": "",
@@ -434,7 +449,7 @@
       "manipulo_susti": "H00476",
       "fecha_envio": "2026-12-07T15:01:00.000+0100",
       "parent_key": "LEAS-8920",
-      "parent_status": "Inspección de salida",
+      "parent_status": "Devuelto a cliente",
       "parent_cliente": "Centro Unico Porte dell Adige H00701",
       "consola_averiada": "",
       "manipulo_averiado": "No aparece",
@@ -614,7 +629,7 @@
       "manipulo_susti": null,
       "fecha_envio": "2026-11-30T17:00:00.000+0100",
       "parent_key": "LEAS-8783",
-      "parent_status": "En preparación presupuesto",
+      "parent_status": "Presupuesto preparado pendiente de enviar",
       "parent_cliente": "SinVello Jerez",
       "consola_averiada": "90860",
       "manipulo_averiado": "30361",
