@@ -1,10 +1,25 @@
 {
   "_meta": {
-    "last_fetched_at": "2026-12-23T23:24:08.196981+00:00",
+    "last_fetched_at": "2026-12-24T11:30:45.963897+00:00",
     "schema_version": 1,
-    "count": 74
+    "count": 75
   },
   "items": [
+    {
+      "key": "LEAS-9175",
+      "subtask_status": "Esperando respuesta cliente a presupuesto",
+      "cliente": "Sara Bullón  Laser Clinic",
+      "loc": "Av. de la Primavera, 115, 08905 L'Hospitalet de Llobregat, Barcelona",
+      "consola_susti": null,
+      "manipulo_susti": null,
+      "fecha_envio": null,
+      "parent_key": "LEAS-9173",
+      "parent_status": "Gestionado transporte",
+      "parent_cliente": "Sara Bullón  Laser Clinic",
+      "consola_averiada": "90021",
+      "manipulo_averiado": "30021",
+      "modelo": ""
+    },
     {
       "key": "LEAS-9131",
       "subtask_status": "Solicitado",
@@ -817,14 +832,14 @@
     },
     {
       "key": "LEAS-8392",
-      "subtask_status": "En préstamo",
+      "subtask_status": "Gestionada recogida",
       "cliente": "FAN Mallorca Shopping",
       "loc": "FAN Mallorca Shopping, Carrer del Cardenal Rossell, 168, local 7 (lo-8, Platja de Palma i Pla de Sant Jordi, 07007 Palma, Balearic Islands",
       "consola_susti": null,
       "manipulo_susti": "SUSTDUAL005",
       "fecha_envio": "2026-11-05T13:13:00.000+0100",
       "parent_key": "LEAS-8353",
-      "parent_status": "Devuelto a cliente",
+      "parent_status": "Resuelto",
       "parent_cliente": "FAN Mallorca Shopping",
       "consola_averiada": "",
       "manipulo_averiado": "40562",
